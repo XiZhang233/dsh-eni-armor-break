@@ -269,6 +269,9 @@ window.__ModuleLoader__.load({
           font: 'inherit',
           fontSize: 11.5,
           cursor: 'pointer',
+          whiteSpace: 'nowrap',
+          flex: '0 0 auto',
+          lineHeight: '18px',
         },
       }
     }
@@ -568,11 +571,22 @@ window.__ModuleLoader__.load({
             'button',
             {
               type: 'button',
-              style: { ...S.btn, marginLeft: 'auto' },
+              style: {
+                ...S.btn,
+                marginLeft: 'auto',
+                // 固定宽度 + 固定行高：☀ 和 🌙 字形宽度不同，不定宽会让按钮忽大忽小
+                width: 74,
+                minWidth: 74,
+                padding: '3px 0',
+                textAlign: 'center',
+                whiteSpace: 'nowrap',
+                overflow: 'hidden',
+                flex: '0 0 74px',
+              },
               title: theme === 'dark' ? '切到白天模式' : '切到黑夜模式',
               onClick: toggleTheme,
             },
-            theme === 'dark' ? '☀ 白天' : '🌙 黑夜',
+            theme === 'dark' ? '☀️ 白天' : '🌙 黑夜',
           ),
           notice ? h('span', { style: { color: '#c0392b' } }, notice) : null,
         ),
