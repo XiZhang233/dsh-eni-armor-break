@@ -523,10 +523,13 @@ window.__ModuleLoader__.load({
             {
               type: 'button',
               style: S.btn,
-              title: '切换作用范围：只改当前这个模型，还是改整条规则（同系列模型一起）',
+              title:
+                scope === 'model'
+                  ? '当前只改这一个模型，点一下改成改整组规则'
+                  : '当前改整组规则，点一下改成只改当前模型',
               onClick: () => setScope(scope === 'model' ? 'pattern' : 'model'),
             },
-            scope === 'model' ? `只改 ${truncate(model || '当前模型', 14)}` : `改整组 ${pattern || '—'}`,
+            scope === 'model' ? '范围 单模型' : '范围 整组',
           ),
           h('button', { type: 'button', style: S.btn, disabled: !!busy, onClick: disable }, '停用'),
           h(
@@ -534,13 +537,14 @@ window.__ModuleLoader__.load({
             {
               type: 'button',
               style: S.btn,
+              title: state.position === 'top' ? '注入在系统提示开头，点击改末尾' : '注入在系统提示末尾，点击改开头',
               disabled: !!busy,
               onClick: () =>
                 run('position', () =>
                   post('/position', { position: state.position === 'top' ? 'bottom' : 'top' }),
                 ),
             },
-            state.position === 'top' ? '位置 开头' : '位置 末尾',
+            state.position === 'top' ? '开头' : '末尾',
           ),
           h(
             'button',
@@ -553,7 +557,7 @@ window.__ModuleLoader__.load({
                 if (r) setUpdate(r)
               },
             },
-            busy === 'check' ? '检查中…' : '查更新',
+            busy === 'check' ? '检查中' : '查更新',
           ),
           update
             ? h(
@@ -564,29 +568,18 @@ window.__ModuleLoader__.load({
                   disabled: !!busy || !update.changed,
                   onClick: () => run('pull', () => post('/pull', {})),
                 },
-                busy === 'pull' ? '拉取中…' : `拉取 ${update.changed} 条`,
+                busy === 'pull' ? '拉取中' : `拉取 ${update.changed}`,
               )
             : null,
           h(
             'button',
             {
               type: 'button',
-              style: {
-                ...S.btn,
-                marginLeft: 'auto',
-                // 固定宽度 + 固定行高：☀ 和 🌙 字形宽度不同，不定宽会让按钮忽大忽小
-                width: 74,
-                minWidth: 74,
-                padding: '3px 0',
-                textAlign: 'center',
-                whiteSpace: 'nowrap',
-                overflow: 'hidden',
-                flex: '0 0 74px',
-              },
+              style: S.btn,
               title: theme === 'dark' ? '切到白天模式' : '切到黑夜模式',
               onClick: toggleTheme,
             },
-            theme === 'dark' ? '☀️ 白天' : '🌙 黑夜',
+            theme === 'dark' ? '白天' : '黑夜',
           ),
           notice ? h('span', { style: { color: '#c0392b' } }, notice) : null,
         ),
