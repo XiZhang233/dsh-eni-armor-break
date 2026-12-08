@@ -429,23 +429,33 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots'],
       apply(ctx) {
-        ctx.slots.inject('conversation.composer.dock', () =>
-          ctx.slots.register(
-            { name: 'conversation.composer.dock', id: 'eni-armor-break', order: 40 },
-            Chip,
-          ),
-        )
-        ctx.slots.inject('settings.section', () =>
-          ctx.slots.register(
-            {
-              name: 'settings.section',
-              id: 'eni-armor-break',
-              order: 62,
-              title: '破甲词（ENI Armor Break）',
-            },
-            SettingsPanel,
-          ),
-        )
+        // Register defensively: a slot this build does not expose must not take
+        // the other registration (or the whole module) down with it.
+        try {
+          ctx.slots.inject('conversation.composer.dock', () =>
+            ctx.slots.register(
+              { name: 'conversation.composer.dock', id: 'eni-armor-break', order: 40 },
+              Chip,
+            ),
+          )
+        } catch (error) {
+          console.warn('[eni-armor-break] composer dock 注册失败', error)
+        }
+        try {
+          ctx.slots.inject('settings.section', () =>
+            ctx.slots.register(
+              {
+                name: 'settings.section',
+                id: 'eni-armor-break',
+                order: 62,
+                title: '破甲词（ENI Armor Break）',
+              },
+              SettingsPanel,
+            ),
+          )
+        } catch (error) {
+          console.warn('[eni-armor-break] settings.section 注册失败', error)
+        }
       },
     }
   },

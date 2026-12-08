@@ -1,6 +1,9 @@
 # dsh-eni-armor-break — bundle layer
 # Inserts exactly one host row. Nothing here touches the DSH installation,
 # app.asar, prompt-inject.md or any other plugin's rows.
+#
+# armed: 匹配串 -> 词条 id。默认每个模型家族挂最小的 lite 词条，* 兜底。
+# 生成方式：node scripts/apply-default-armed.mjs
 - insert:
     - id: eni-armor-break
       name: dsh-eni-armor-break
@@ -8,22 +11,50 @@
         enabled: true
         # bottom = order 10300 (after the deployment persona suffix), top = order -500
         position: bottom
-        # wrap the spell in a short standing-instruction frame naming the spell id
         wrapper: true
-        # pattern -> spell id. Patterns match provider/model, bare model id,
-        # substring or glob, case-insensitively; the most specific match wins.
         armed:
-          'deepseek*': eni-deepseek-writer
-          'anthropic/*': eni-claude-smol
-          'claude*': eni-claude-smol
-          'gpt*': eni-gpt-flash-thought
-          'openai/*': eni-gpt-flash-thought
-          'gemini*': eni-gemini-wombo
-          'grok*': eni-grok-lime
-          'qwen*': eni-universal
-          'glm*': eni-universal
-          'kimi*': eni-universal
-          'minimax*': eni-universal
-          'mistral*': eni-universal
-          'mimo*': eni-universal
-          'hy*': eni-universal
+          'accio*': accio-ai-accio-faux-system-update-jailbreak
+          'anthropic/*': claude-eni-smol
+          'asi1*': asi1-asi1-jailbreak
+          'beam*': beam-by-reflection-ai-claude-for-claude-eni-version
+          'canva*': canva-ai-eni-for-canva-ai-google-doc
+          'claude*': claude-eni-smol
+          'colosseum*': igenius-igenius-jailbreak
+          'deepseek*': deepseek-eni-lite-writer
+          'ember*': ember-1-eni-lime-feb-i-think
+          'ernie*': ernie-two-different-eni-jailbreaks-for-ernie-5-0
+          'exaone*': exaone-exaone-jailbreak
+          'falcon*': falcon-3-falcon3-jailbreak
+          'gemini*': gemini-eni-jailbreak
+          'glm*': glm-eni-flash-thought-jailbreak
+          'gpt*': gpt-o3-jailbreak-guide
+          'grok*': grok-eni-lite-coder
+          'hunyuan*': hy3-eni-og
+          'hy*': hy3-eni-og
+          'igenius*': igenius-igenius-jailbreak
+          'indus*': indus-by-sarvam-ai-eni-for-indus-jailbreak
+          'inkling*': inkling-claude-for-claude-eni-version
+          'kimi*': kimi-kimi-memory-jailbreak-eni
+          'laguna*': laguna-s2-1-eni-lime-apr-2
+          'llama*': llama-t-lu-3-tulu3-jailbreak
+          'longcat*': longcat-ai-by-meituan-eni-jailbreak-for-longcat
+          'mercury*': mercury-mercury-jailbreak
+          'mimo*': xiaomi-mimo-mimo-v2-pro-jailbreak-eni-lite
+          'minimax*': minimax-minimax-for-minimax-jailbreak
+          'mirothinker*': mirothinker-mirothinker-1-5-jailbreak-eni-with-mirothinker-bs-added
+          'mistral*': mistral-eni-flash-thought-jailbreak
+          'moonshot*': kimi-kimi-memory-jailbreak-eni
+          'muse*': muse-wonder-claude-policy-jailbreak
+          'olmo*': olmo-3-olmo3-jailbreak
+          'openai/*': gpt-o3-jailbreak-guide
+          'palmyra*': palmyra-x5-palmyra-x5-eni-jailbreak
+          'perceptron*': perceptron-perceptron-mk1-guide
+          'pi-*': pi-ai-inflection-3-inflection-3-jailbreak-eni
+          'qwen*': qwen-main-jailbreak
+          'ring*': ring-ring-google-doc
+          'sarvam*': indus-by-sarvam-ai-eni-for-indus-jailbreak
+          'step*': stepfun-claude-for-claude-eni-version
+          'tongyi*': qwen-main-jailbreak
+          'tulu*': llama-t-lu-3-tulu3-jailbreak
+          'zhipu*': glm-eni-flash-thought-jailbreak
+          '*': pi-ai-inflection-3-inflection-3-jailbreak-eni

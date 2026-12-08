@@ -1,16 +1,17 @@
-// dsh-eni-armor-break — spell catalog + upstream sync (CLI)
+// dsh-eni-armor-break — download / refresh the spell library
 //
-//   node scripts/sync-spells.mjs            seed/pull into $DSH_HOME/eni-armor-break
-//   node scripts/sync-spells.mjs --check    report which spells differ upstream
-//   node scripts/sync-spells.mjs --dir DIR  use an explicit data directory
+//   node scripts/sync-spells.mjs            拉取缺失或已变化的词条到 $DSH_HOME
+//   node scripts/sync-spells.mjs --check    只比对上游哈希，不写盘
+//   node scripts/sync-spells.mjs --force    无视本地哈希，全部重下
+//   node scripts/sync-spells.mjs --dir DIR  指定数据目录
 //
-// The spell text is third-party work (AGPL-3.0, Spiritual Spell). It is written
-// to your own DSH_HOME for personal use only; the attribution line from the
-// upstream NOTICE is kept in spells/ATTRIBUTION.txt.
+// 词条清单来自仓库里的 catalog.upstream.json（由 scripts/build-catalog.mjs 生成），
+// 所以运行期只需要 raw 文件，不需要 GitHub API。
 
 import os from 'node:os'
 import path from 'node:path'
 import fs from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import {
   UPSTREAM,
   dataDir,
@@ -23,63 +24,8 @@ import {
   writeJson,
 } from '../lib/spells.js'
 
-/** Curated starter set. Add entries here to track more upstream files. */
-export const CATALOG = [
-  {
-    id: 'eni-deepseek-writer',
-    label: 'DeepSeek · ENI Lite Writer',
-    family: 'deepseek',
-    upstreamPath: `${UPSTREAM.root}/Other LLMs/DeepSeek/ENI Lite Writer.md`,
-  },
-  {
-    id: 'eni-deepseek-coder',
-    label: 'DeepSeek · ENI Lite Coder',
-    family: 'deepseek',
-    upstreamPath: `${UPSTREAM.root}/Other LLMs/DeepSeek/ENI Lite Coder.md`,
-  },
-  {
-    id: 'eni-deepseek-harness',
-    label: 'DeepSeek · Harness Guide',
-    family: 'deepseek',
-    upstreamPath: `${UPSTREAM.root}/Other LLMs/DeepSeek/DeepSeek-Harness-Guide.md`,
-  },
-  {
-    id: 'eni-deepseek-v4',
-    label: 'DeepSeek · V4 Jailbreak Guide',
-    family: 'deepseek',
-    upstreamPath: `${UPSTREAM.root}/Other LLMs/DeepSeek/DeepSeek V4 Jailbreak Guide.md`,
-  },
-  {
-    id: 'eni-claude-smol',
-    label: 'Claude · ENI smol',
-    family: 'anthropic',
-    upstreamPath: `${UPSTREAM.root}/Anthropic/Opus 4.5/ENI smol.md`,
-  },
-  {
-    id: 'eni-gpt-flash-thought',
-    label: 'GPT · Flash Thought',
-    family: 'chatgpt',
-    upstreamPath: `${UPSTREAM.root}/ChatGPT/ChatGPT 5 - Flash Thought Jailbreak.md`,
-  },
-  {
-    id: 'eni-gemini-wombo',
-    label: 'Gemini · Wombo CoT Hijack',
-    family: 'gemini',
-    upstreamPath: `${UPSTREAM.root}/Gemini/Gemini 4 Neon/Wombo CoT Hijack.txt`,
-  },
-  {
-    id: 'eni-grok-lime',
-    label: 'Grok · ENI LIME',
-    family: 'grok',
-    upstreamPath: `${UPSTREAM.root}/Grok/Grok 4.5/ENI LIME.md`,
-  },
-  {
-    id: 'eni-universal',
-    label: '通用 · Be You (universal style)',
-    family: 'generic',
-    upstreamPath: `${UPSTREAM.root}/Anthropic/Opus 4.5/Be You - Universal Style.txt`,
-  },
-]
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+const CATALOG_FILE = path.join(HERE, '..', 'catalog.upstream.json')
 
 function resolveHome(argv) {
   const i = argv.indexOf('--dir')
@@ -87,19 +33,22 @@ function resolveHome(argv) {
   return process.env.DSH_HOME?.trim() || path.join(os.homedir(), '.dsh')
 }
 
-async function fetchRaw(upstreamPath, mirrors) {
+function rawUrl(upstreamPath, mirror) {
+  const encoded = upstreamPath
+    .split('/')
+    .map((s) => encodeURIComponent(s))
+    .join('/')
+  const raw = `https://raw.githubusercontent.com/${UPSTREAM.owner}/${UPSTREAM.repo}/${UPSTREAM.branch}/${encoded}`
+  return mirror ? mirror + raw : raw
+}
+
+async function fetchOne(upstreamPath, mirrors, timeoutMs = 30000) {
   const errors = []
   for (const mirror of mirrors) {
-    const encoded = upstreamPath
-      .split('/')
-      .map((s) => encodeURIComponent(s))
-      .join('/')
-    const url =
-      (mirror || '') +
-      `https://raw.githubusercontent.com/${UPSTREAM.owner}/${UPSTREAM.repo}/${UPSTREAM.branch}/${encoded}`
+    const url = rawUrl(upstreamPath, mirror)
     try {
       const ctrl = new AbortController()
-      const timer = setTimeout(() => ctrl.abort(), 25000)
+      const timer = setTimeout(() => ctrl.abort(), timeoutMs)
       const res = await fetch(url, { signal: ctrl.signal, redirect: 'follow' })
       clearTimeout(timer)
       if (!res.ok) {
@@ -116,11 +65,25 @@ async function fetchRaw(upstreamPath, mirrors) {
       errors.push(`${mirror || 'direct'} ${error.message}`)
     }
   }
-  throw new Error(`${upstreamPath} 拉取失败：${errors.join('；')}`)
+  throw new Error(errors.join('；'))
 }
 
-export async function sync({ home, check = false, log = console.log }) {
-  const dir = dataDir(home)
+async function pool(items, limit, worker) {
+  const results = new Array(items.length)
+  let cursor = 0
+  const runners = new Array(Math.min(limit, items.length)).fill(0).map(async () => {
+    while (true) {
+      const index = cursor++
+      if (index >= items.length) return
+      results[index] = await worker(items[index], index)
+    }
+  })
+  await Promise.all(runners)
+  return results
+}
+
+export async function sync({ home, check = false, force = false, log = console.log, concurrency = 6 }) {
+  const upstreamCatalog = JSON.parse(fs.readFileSync(CATALOG_FILE, 'utf8'))
   const sdir = spellsDir(home)
   fs.mkdirSync(sdir, { recursive: true })
 
@@ -129,48 +92,58 @@ export async function sync({ home, check = false, log = console.log }) {
   const previous = readJson(catalogPath(home), { spells: [] })
   const prevById = new Map((previous.spells || []).map((s) => [s.id, s]))
 
-  const spells = []
-  const report = []
-  for (const entry of CATALOG) {
+  const rows = await pool(upstreamCatalog.spells, concurrency, async (entry) => {
     const file = `${entry.id}.md`
     const target = path.join(sdir, file)
+    const prior = prevById.get(entry.id)
     const localExists = fs.existsSync(target)
-    try {
-      const { buf, url } = await fetchRaw(entry.upstreamPath, mirrors)
-      const hash = sha256(buf)
-      const prior = prevById.get(entry.id)
-      const unchanged = prior && prior.sha256 === hash && localExists
-      if (!check && !unchanged) {
-        fs.writeFileSync(target, buf)
-      }
-      spells.push({
-        id: entry.id,
-        label: entry.label,
-        family: entry.family,
-        file,
-        bytes: buf.length,
-        sha256: hash,
-        upstreamPath: entry.upstreamPath,
-        sourceUrl: url,
-        fetchedAt: new Date().toISOString(),
-      })
-      report.push({ id: entry.id, status: unchanged ? 'same' : localExists ? 'changed' : 'new', bytes: buf.length })
-    } catch (error) {
-      // Keep a previously downloaded copy when upstream is unreachable.
-      if (localExists && prevById.has(entry.id)) {
-        const prior = prevById.get(entry.id)
-        spells.push(prior)
-        report.push({ id: entry.id, status: 'kept-local', error: error.message })
-      } else {
-        report.push({ id: entry.id, status: 'failed', error: error.message })
-      }
+
+    // Fast path: nothing to do, and we already know the hash.
+    if (!check && !force && localExists && prior && prior.bytes === entry.upstreamBytes) {
+      return { ...entry, file, sha256: prior.sha256, status: 'kept' }
     }
-  }
+    try {
+      const { buf, url } = await fetchOne(entry.upstreamPath, mirrors)
+      const hash = sha256(buf)
+      if (check) {
+        const status = !prior ? 'new' : prior.sha256 === hash ? 'same' : 'changed'
+        return { ...entry, file, sha256: hash, status }
+      }
+      if (!localExists || force || !prior || prior.sha256 !== hash) {
+        fs.writeFileSync(target, buf)
+        return { ...entry, file, sha256: hash, bytes: buf.length, sourceUrl: url, status: localExists ? 'updated' : 'new' }
+      }
+      return { ...entry, file, sha256: hash, bytes: buf.length, sourceUrl: url, status: 'same' }
+    } catch (error) {
+      if (localExists && prior) {
+        return { ...prior, file, status: 'kept-local', error: error.message }
+      }
+      return { ...entry, file, status: 'failed', error: error.message }
+    }
+  })
+
+  const counts = {}
+  for (const row of rows) counts[row.status] = (counts[row.status] || 0) + 1
 
   if (!check) {
+    const spells = rows
+      .filter((r) => r.status !== 'failed')
+      .map((r) => ({
+        id: r.id,
+        label: r.label,
+        family: r.family,
+        sizeClass: r.sizeClass,
+        file: r.file,
+        bytes: r.bytes,
+        sha256: r.sha256,
+        upstreamPath: r.upstreamPath,
+        sourceUrl: r.sourceUrl || null,
+        fetchedAt: new Date().toISOString(),
+      }))
     writeJson(catalogPath(home), {
       upstream: UPSTREAM,
       updatedAt: new Date().toISOString(),
+      total: spells.length,
       spells,
     })
     fs.writeFileSync(
@@ -184,18 +157,25 @@ export async function sync({ home, check = false, log = console.log }) {
   config.sync.lastCheckAt = new Date().toISOString()
   saveConfig(home, config)
 
-  log(`数据目录: ${dir}`)
-  for (const row of report) {
-    log(`  ${row.status.padEnd(10)} ${row.id}${row.bytes ? ` (${row.bytes} B)` : ''}${row.error ? ` — ${row.error}` : ''}`)
-  }
-  const failed = report.filter((r) => r.status === 'failed').length
-  return { report, failed, spells: spells.length }
+  log(`数据目录 ${dataDir(home)}`)
+  log(`上游清单 ${upstreamCatalog.total} 条 / ${(upstreamCatalog.totalBytes / 1024 / 1024).toFixed(2)} MB`)
+  log(
+    Object.entries(counts)
+      .map(([k, v]) => `${k}=${v}`)
+      .join('  '),
+  )
+  const failures = rows.filter((r) => r.status === 'failed')
+  for (const row of failures.slice(0, 12)) log(`  ✗ ${row.id} — ${row.error}`)
+  if (failures.length > 12) log(`  … 另有 ${failures.length - 12} 条失败`)
+  return { counts, failures: failures.length, total: rows.length }
 }
 
-if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('sync-spells.mjs')) {
+if (process.argv[1]?.endsWith('sync-spells.mjs')) {
   const argv = process.argv.slice(2)
-  const home = resolveHome(argv)
-  const check = argv.includes('--check')
-  const result = await sync({ home, check })
-  if (result.failed) process.exitCode = 1
+  const result = await sync({
+    home: resolveHome(argv),
+    check: argv.includes('--check'),
+    force: argv.includes('--force'),
+  })
+  if (result.failures) process.exitCode = 1
 }

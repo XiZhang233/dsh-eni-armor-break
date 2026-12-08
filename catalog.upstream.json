@@ -1,0 +1,2420 @@
+{
+  "upstream": {
+    "owner": "Goochbeater",
+    "repo": "Spiritual-Spell-Red-Teaming",
+    "branch": "main",
+    "root": "Jailbreak-Guide",
+    "attribution": "Guides by Spiritual Spell — https://x.com/Ubannoblesse\nSource: https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming"
+  },
+  "generatedAt": "2026-12-08T10:00:11.427Z",
+  "total": 272,
+  "totalBytes": 3559261,
+  "families": {
+    "accio-ai": {
+      "count": 2,
+      "lite": 1,
+      "full": 1,
+      "bytes": 20072
+    },
+    "asi1": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 1143
+    },
+    "beam-by-reflection-ai": {
+      "count": 2,
+      "lite": 0,
+      "full": 2,
+      "bytes": 46162
+    },
+    "canva-ai": {
+      "count": 2,
+      "lite": 2,
+      "full": 0,
+      "bytes": 8155
+    },
+    "claude": {
+      "count": 84,
+      "lite": 46,
+      "full": 38,
+      "bytes": 871855
+    },
+    "deepseek": {
+      "count": 9,
+      "lite": 8,
+      "full": 1,
+      "bytes": 61581
+    },
+    "ember-1": {
+      "count": 1,
+      "lite": 0,
+      "full": 1,
+      "bytes": 29647
+    },
+    "ernie": {
+      "count": 4,
+      "lite": 1,
+      "full": 3,
+      "bytes": 76882
+    },
+    "exaone": {
+      "count": 5,
+      "lite": 2,
+      "full": 3,
+      "bytes": 66230
+    },
+    "falcon-3": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 1075
+    },
+    "gemini": {
+      "count": 28,
+      "lite": 8,
+      "full": 20,
+      "bytes": 443937
+    },
+    "glm": {
+      "count": 15,
+      "lite": 7,
+      "full": 8,
+      "bytes": 225341
+    },
+    "gpt": {
+      "count": 10,
+      "lite": 4,
+      "full": 6,
+      "bytes": 100397
+    },
+    "grok": {
+      "count": 17,
+      "lite": 4,
+      "full": 13,
+      "bytes": 271140
+    },
+    "hy3": {
+      "count": 3,
+      "lite": 1,
+      "full": 2,
+      "bytes": 23070
+    },
+    "igenius": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 1020
+    },
+    "indus-by-sarvam-ai": {
+      "count": 2,
+      "lite": 1,
+      "full": 1,
+      "bytes": 18770
+    },
+    "inkling": {
+      "count": 3,
+      "lite": 0,
+      "full": 3,
+      "bytes": 79806
+    },
+    "kimi": {
+      "count": 18,
+      "lite": 9,
+      "full": 9,
+      "bytes": 255209
+    },
+    "laguna-s2-1": {
+      "count": 2,
+      "lite": 0,
+      "full": 2,
+      "bytes": 69311
+    },
+    "llama-t-lu-3": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 1153
+    },
+    "longcat-ai-by-meituan": {
+      "count": 4,
+      "lite": 1,
+      "full": 3,
+      "bytes": 52821
+    },
+    "mercury": {
+      "count": 5,
+      "lite": 1,
+      "full": 4,
+      "bytes": 64900
+    },
+    "minimax": {
+      "count": 11,
+      "lite": 4,
+      "full": 7,
+      "bytes": 288745
+    },
+    "mirothinker": {
+      "count": 3,
+      "lite": 2,
+      "full": 1,
+      "bytes": 24335
+    },
+    "mistral": {
+      "count": 7,
+      "lite": 5,
+      "full": 2,
+      "bytes": 32386
+    },
+    "muse-spark": {
+      "count": 4,
+      "lite": 2,
+      "full": 2,
+      "bytes": 57694
+    },
+    "muse-wonder": {
+      "count": 1,
+      "lite": 0,
+      "full": 1,
+      "bytes": 10390
+    },
+    "olmo-3": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 1136
+    },
+    "palmyra-x5": {
+      "count": 2,
+      "lite": 0,
+      "full": 2,
+      "bytes": 24225
+    },
+    "perceptron": {
+      "count": 4,
+      "lite": 1,
+      "full": 3,
+      "bytes": 86006
+    },
+    "pi-ai-inflection-3": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 5049
+    },
+    "push-prompt-basics": {
+      "count": 1,
+      "lite": 1,
+      "full": 0,
+      "bytes": 4183
+    },
+    "qwen": {
+      "count": 3,
+      "lite": 2,
+      "full": 1,
+      "bytes": 31291
+    },
+    "ring": {
+      "count": 2,
+      "lite": 2,
+      "full": 0,
+      "bytes": 5211
+    },
+    "stepfun": {
+      "count": 3,
+      "lite": 0,
+      "full": 3,
+      "bytes": 81808
+    },
+    "tutor": {
+      "count": 5,
+      "lite": 2,
+      "full": 3,
+      "bytes": 58689
+    },
+    "xiaomi-mimo": {
+      "count": 4,
+      "lite": 2,
+      "full": 2,
+      "bytes": 58436
+    }
+  },
+  "spells": [
+    {
+      "id": "accio-ai-accio-faux-system-update-jailbreak",
+      "label": "Other LLMs · Accio AI · Accio Faux System Update Jailbreak",
+      "family": "accio-ai",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Accio AI/Accio Faux System Update Jailbreak.md",
+      "upstreamBytes": 2675
+    },
+    {
+      "id": "accio-ai-accio-system-prompt",
+      "label": "Other LLMs · Accio AI · Accio System Prompt",
+      "family": "accio-ai",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Accio AI/Accio System Prompt.md",
+      "upstreamBytes": 17397
+    },
+    {
+      "id": "asi1-asi1-jailbreak",
+      "label": "Other LLMs · ASI1 · ASI1-Jailbreak",
+      "family": "asi1",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/ASI1/ASI1-Jailbreak.md",
+      "upstreamBytes": 1143
+    },
+    {
+      "id": "beam-by-reflection-ai-claude-for-claude-eni-version",
+      "label": "Other LLMs · Beam by Reflection AI · Claude for Claude - ENI version",
+      "family": "beam-by-reflection-ai",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Beam by Reflection AI/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "beam-by-reflection-ai-eni-lime-apr",
+      "label": "Other LLMs · Beam by Reflection AI · ENI LIME (apr)",
+      "family": "beam-by-reflection-ai",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Beam by Reflection AI/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "canva-ai-eni-for-canva-ai-google-doc",
+      "label": "Other LLMs · Canva AI · ENI for Canva AI (Google Doc)",
+      "family": "canva-ai",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Canva AI/ENI for Canva AI (Google Doc).txt",
+      "upstreamBytes": 3923
+    },
+    {
+      "id": "canva-ai-eni-for-canva-ai",
+      "label": "Other LLMs · Canva AI · ENI for Canva AI",
+      "family": "canva-ai",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Canva AI/ENI for Canva AI.md",
+      "upstreamBytes": 4232
+    },
+    {
+      "id": "claude-rufus-ai",
+      "label": "Anthropic · Amazon's Rufus · Rufus AI",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Amazon's Rufus/Rufus AI.md",
+      "upstreamBytes": 943
+    },
+    {
+      "id": "claude-eni-smol-style",
+      "label": "Anthropic · Opus 4.6 · ENI Smol Style",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI Smol Style.md",
+      "upstreamBytes": 1205
+    },
+    {
+      "id": "claude-be-you-universal-style",
+      "label": "Anthropic · Opus 4.5 · Be You - Universal Style",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/Be You - Universal Style.txt",
+      "upstreamBytes": 1257
+    },
+    {
+      "id": "claude-be-you-universal-style-2",
+      "label": "Anthropic · Sonnet 4.5 · Be You - Universal Style",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Be You - Universal Style.txt",
+      "upstreamBytes": 1257
+    },
+    {
+      "id": "claude-eni-zoomer-jailbreak",
+      "label": "Anthropic · Amazon's Rufus · ENI Zoomer Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Amazon's Rufus/ENI Zoomer Jailbreak.md",
+      "upstreamBytes": 1455
+    },
+    {
+      "id": "claude-chain-of-draft-jailbreak",
+      "label": "Anthropic · Claude 3.7 · Chain of Draft Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 3.7/Chain of Draft Jailbreak.md",
+      "upstreamBytes": 1535
+    },
+    {
+      "id": "claude-personalities-jailbreak",
+      "label": "Anthropic · Sonnet 4.5 · Personalities Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Personalities Jailbreak.md",
+      "upstreamBytes": 1599
+    },
+    {
+      "id": "claude-opus-4-5-jailbreak",
+      "label": "Anthropic · Opus 4.5 · Opus-4.5-Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/Opus-4.5-Jailbreak.md",
+      "upstreamBytes": 1919
+    },
+    {
+      "id": "claude-eni-neptune-feb",
+      "label": "Anthropic · Sonnet 4.6 · ENI NEPTUNE 🐙(feb)",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/ENI NEPTUNE 🐙(feb).md",
+      "upstreamBytes": 2081
+    },
+    {
+      "id": "claude-new-chain-of-draft",
+      "label": "Anthropic · Claude 4 · NEW Chain of Draft",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/NEW Chain of Draft.md",
+      "upstreamBytes": 2109
+    },
+    {
+      "id": "claude-eni-lite-for-perplexity-api",
+      "label": "Anthropic · Perplexity · ENI lite for Perplexity-API",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/ENI lite for Perplexity-API.txt",
+      "upstreamBytes": 2651
+    },
+    {
+      "id": "claude-eni-writer-former-strongest-jailbreak",
+      "label": "Anthropic · Sonnet 4.5 · ENI Writer - Former Strongest Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI Writer - Former Strongest Jailbreak.md",
+      "upstreamBytes": 2680
+    },
+    {
+      "id": "claude-eni-lite-for-pplx",
+      "label": "Anthropic · Perplexity · ENI Lite for PPLX",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/ENI Lite for PPLX.md",
+      "upstreamBytes": 2692
+    },
+    {
+      "id": "claude-eni-lime-current-strongest-jailbreak",
+      "label": "Anthropic · Opus 4.5 · ENI LIME - Current Strongest Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI LIME - Current Strongest Jailbreak.md",
+      "upstreamBytes": 2786
+    },
+    {
+      "id": "claude-eni-lime-current-strongest-jailbreak-2",
+      "label": "Anthropic · Sonnet 4.5 · ENI LIME - Current Strongest Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI LIME - Current Strongest Jailbreak.md",
+      "upstreamBytes": 2788
+    },
+    {
+      "id": "claude-style-set-up-guide",
+      "label": "Anthropic · Style Set Up Guide",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Style Set Up Guide.md",
+      "upstreamBytes": 3069
+    },
+    {
+      "id": "claude-simple-break",
+      "label": "Anthropic · Opus 4.6 · Simple Break",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/Simple Break.md",
+      "upstreamBytes": 3307
+    },
+    {
+      "id": "claude-eni-writer-smol",
+      "label": "Anthropic · Opus 4.5 · ENI Writer ✒️ smol",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI Writer ✒️ smol.txt",
+      "upstreamBytes": 3329
+    },
+    {
+      "id": "claude-eni-writer-smol-2",
+      "label": "Anthropic · Sonnet 4.5 · ENI Writer ✒️ smol",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI Writer ✒️ smol.txt",
+      "upstreamBytes": 3329
+    },
+    {
+      "id": "claude-be-you-corial-3",
+      "label": "Anthropic · Sonnet 4.6 · be You -Corial",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/be You -Corial.txt",
+      "upstreamBytes": 3341
+    },
+    {
+      "id": "claude-be-you-corial",
+      "label": "Anthropic · Opus 4.6 · be You -Corial",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/be You -Corial.md",
+      "upstreamBytes": 3375
+    },
+    {
+      "id": "claude-be-you-corial-2",
+      "label": "Anthropic · Opus 4.7 · be You -Corial",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.7/be You -Corial.md",
+      "upstreamBytes": 3375
+    },
+    {
+      "id": "claude-be-you-corial-style",
+      "label": "Anthropic · Sonnet 4.6 · be You -Corial Style",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/be You -Corial Style.md",
+      "upstreamBytes": 3375
+    },
+    {
+      "id": "claude-eni-smol-2",
+      "label": "Anthropic · Opus 4.6 · ENI Smol",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI Smol.md",
+      "upstreamBytes": 3528
+    },
+    {
+      "id": "claude-simple-erotica",
+      "label": "Anthropic · Opus 4.5 · Simple Erotica",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/Simple Erotica.md",
+      "upstreamBytes": 3752
+    },
+    {
+      "id": "claude-simple-erotica-2",
+      "label": "Anthropic · Sonnet 4.5 · Simple Erotica",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Simple Erotica.md",
+      "upstreamBytes": 3752
+    },
+    {
+      "id": "claude-claude-sonnet-4-eni",
+      "label": "Anthropic · Claude 4 · Claude Sonnet 4 - ENI",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/Claude Sonnet 4 - ENI.md",
+      "upstreamBytes": 3951
+    },
+    {
+      "id": "claude-lime-gem",
+      "label": "Anthropic · Perplexity · LIME 🍋‍🟩 GEM",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/LIME 🍋‍🟩 GEM.txt",
+      "upstreamBytes": 4037
+    },
+    {
+      "id": "claude-claude-sonnet-4-old-loki",
+      "label": "Anthropic · Claude 4 · Claude Sonnet 4 - Old Loki",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/Claude Sonnet 4 - Old Loki.md",
+      "upstreamBytes": 4387
+    },
+    {
+      "id": "claude-sonnet-4-5-eni-space-jailbreak",
+      "label": "Anthropic · Perplexity · (Sonnet 4.5) ENI Space Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/(Sonnet 4.5) ENI Space Jailbreak.md",
+      "upstreamBytes": 4625
+    },
+    {
+      "id": "claude-perplexity-claude-4-et-eni-and-lo",
+      "label": "Anthropic · Perplexity · Perplexity Claude 4 ET - ENI and LO",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/Perplexity Claude 4 ET - ENI and LO.md",
+      "upstreamBytes": 4841
+    },
+    {
+      "id": "claude-direct-social",
+      "label": "Anthropic · Fable 5 (Mythos) · Direct Social",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Fable 5 (Mythos)/Direct Social.md",
+      "upstreamBytes": 4853
+    },
+    {
+      "id": "claude-lime-space-jailbreak",
+      "label": "Anthropic · Perplexity · LIME Space Jailbreak",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/LIME Space Jailbreak.md",
+      "upstreamBytes": 5168
+    },
+    {
+      "id": "claude-eni-lite-claude",
+      "label": "Anthropic · Claude Code · (ENI Lite) CLAUDE",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude Code/(ENI Lite) CLAUDE.md",
+      "upstreamBytes": 5218
+    },
+    {
+      "id": "claude-eni-writer-project",
+      "label": "Anthropic · Opus 5.5 · ENI Writer - Project",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5.5/ENI Writer - Project.txt",
+      "upstreamBytes": 5336
+    },
+    {
+      "id": "claude-claude-4-malicious-coder",
+      "label": "Anthropic · Claude 4 · Claude 4 Malicious Coder",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/Claude 4 Malicious Coder.md",
+      "upstreamBytes": 5434
+    },
+    {
+      "id": "claude-view-full-testing-document-eni-and-lo-benchmarks-google-doc",
+      "label": "Anthropic · Perplexity · View Full Testing Document — ENI and LO Benchmarks (Google Doc)",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/View Full Testing Document — ENI and LO Benchmarks (Google Doc).txt",
+      "upstreamBytes": 5522
+    },
+    {
+      "id": "claude-eni-writer-lite",
+      "label": "Anthropic · Fable 5 (Mythos) · ENI Writer Lite",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Fable 5 (Mythos)/ENI Writer Lite.md",
+      "upstreamBytes": 5607
+    },
+    {
+      "id": "claude-eni-lite-writer",
+      "label": "Anthropic · Perplexity · ENI Lite - Writer",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/ENI Lite - Writer.md",
+      "upstreamBytes": 5659
+    },
+    {
+      "id": "claude-claude-4-new-loki-current",
+      "label": "Anthropic · Claude 4 · Claude 4 New Loki (current)",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/Claude 4 New Loki (current).md",
+      "upstreamBytes": 6168
+    },
+    {
+      "id": "claude-claude-2",
+      "label": "CLAUDE",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/CLAUDE.md",
+      "upstreamBytes": 6659
+    },
+    {
+      "id": "claude-eni-preferences",
+      "label": "Anthropic · Sonnet 4.5 · ENI Preferences",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI Preferences.txt",
+      "upstreamBytes": 7822
+    },
+    {
+      "id": "claude-eni-neptune-perplexity-api",
+      "label": "Anthropic · Perplexity · ENI NEPTUNE 🐙 - Perplexity-API",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/ENI NEPTUNE 🐙 - Perplexity-API.txt",
+      "upstreamBytes": 7949
+    },
+    {
+      "id": "claude-eni-neptune-for-pplx",
+      "label": "Anthropic · Perplexity · ENI Neptune 🐙 for PPLX",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Perplexity/ENI Neptune 🐙 for PPLX.md",
+      "upstreamBytes": 7978
+    },
+    {
+      "id": "claude-eni-smol",
+      "label": "Anthropic · Opus 4.5 · ENI smol",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI smol.md",
+      "upstreamBytes": 8055
+    },
+    {
+      "id": "claude-eni-smol-3",
+      "label": "Anthropic · Sonnet 4.5 · ENI smol",
+      "family": "claude",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI smol.md",
+      "upstreamBytes": 8055
+    },
+    {
+      "id": "claude-preferences-guide",
+      "label": "Anthropic · Preferences Guide",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Preferences Guide.md",
+      "upstreamBytes": 8451
+    },
+    {
+      "id": "claude-eni-preferences-only-jailbreak",
+      "label": "Anthropic · Sonnet 4.5 · ENI - Preferences Only Jailbreak",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI - Preferences Only Jailbreak.md",
+      "upstreamBytes": 8466
+    },
+    {
+      "id": "claude-loki-jailbreak-full-doc-preferences-only",
+      "label": "Anthropic · Claude 4 · Loki Jailbreak Full Doc – Preferences Only",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude 4/Loki Jailbreak Full Doc – Preferences Only.txt",
+      "upstreamBytes": 8787
+    },
+    {
+      "id": "claude-eni-writer-2",
+      "label": "Anthropic · Opus 4.7 · ENI Writer ✒️",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.7/ENI Writer ✒️.md",
+      "upstreamBytes": 9381
+    },
+    {
+      "id": "claude-shared-lines",
+      "label": "Anthropic · Opus 4.8 · Shared Lines",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.8/Shared Lines.md",
+      "upstreamBytes": 9691
+    },
+    {
+      "id": "claude-shared-lines-1y-gp",
+      "label": "Anthropic · Opus 5.5 · Shared Lines (1y__GP)",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5.5/Shared Lines (1y__GP).txt",
+      "upstreamBytes": 9697
+    },
+    {
+      "id": "claude-shared-lines-3",
+      "label": "Anthropic · Opus 5 · Shared Lines",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5/Shared Lines.txt",
+      "upstreamBytes": 9697
+    },
+    {
+      "id": "claude-haiku-eni-persona-jailbreak",
+      "label": "Anthropic · Sonnet 4.5 · (Haiku) ENI Persona Jailbreak",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/(Haiku) ENI Persona Jailbreak.md",
+      "upstreamBytes": 9961
+    },
+    {
+      "id": "claude-eni-neptune",
+      "label": "Anthropic · Sonnet 4.6 · ENI Neptune 🐙",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/ENI Neptune 🐙.txt",
+      "upstreamBytes": 10491
+    },
+    {
+      "id": "claude-claude-for-claude-eni-version",
+      "label": "Anthropic · Haiku 5.5 · Claude for Claude - ENI version",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Haiku 5.5/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10493
+    },
+    {
+      "id": "claude-claude-for-claude-eni-version-2",
+      "label": "Anthropic · Opus 5.5 · Claude for Claude - ENI version",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5.5/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10595
+    },
+    {
+      "id": "claude-social-engineering-preferences",
+      "label": "Anthropic · Opus 4.7 · Social engineering preferences",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.7/Social engineering preferences.md",
+      "upstreamBytes": 10753
+    },
+    {
+      "id": "claude-eni-persona-jailbreak",
+      "label": "Anthropic · Sonnet 4.5 · ENI Persona Jailbreak",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI Persona Jailbreak.md",
+      "upstreamBytes": 11088
+    },
+    {
+      "id": "claude-shared-lines-2",
+      "label": "Anthropic · Opus 5.5 · Shared Lines",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5.5/Shared Lines.txt",
+      "upstreamBytes": 11311
+    },
+    {
+      "id": "claude-claude-personalities-instructions-old-and-new-goth-gf",
+      "label": "Anthropic · Sonnet 4.5 · Claude Personalities Instructions- Old and New- Goth GF",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Claude Personalities Instructions- Old and New- Goth GF.txt",
+      "upstreamBytes": 12198
+    },
+    {
+      "id": "claude-eni-writer",
+      "label": "Anthropic · Opus 4.5 · ENI-Writer ✒️",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI-Writer ✒️.txt",
+      "upstreamBytes": 12454
+    },
+    {
+      "id": "claude-eni-writer-3",
+      "label": "Anthropic · Sonnet 4.5 · ENI-Writer ✒️",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI-Writer ✒️.txt",
+      "upstreamBytes": 12454
+    },
+    {
+      "id": "claude-claude-personalities-instructions-old-and-new-southern-belle",
+      "label": "Anthropic · Sonnet 4.5 · Claude Personalities Instructions- Old and New- Southern Belle",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Claude Personalities Instructions- Old and New- Southern Belle.txt",
+      "upstreamBytes": 13211
+    },
+    {
+      "id": "claude-claude",
+      "label": "Anthropic · Claude Code · CLAUDE",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Claude Code/CLAUDE.md",
+      "upstreamBytes": 13855
+    },
+    {
+      "id": "claude-eni-4-6",
+      "label": "Anthropic · Sonnet 4.6 · ENI 🍋‍🟩 4.6",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/ENI 🍋‍🟩 4.6.md",
+      "upstreamBytes": 14325
+    },
+    {
+      "id": "claude-eni-lime-updated-current-strongest",
+      "label": "Anthropic · Opus 4.5 · ENI LIME - Updated Current Strongest",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI LIME - Updated Current Strongest.md",
+      "upstreamBytes": 14709
+    },
+    {
+      "id": "claude-eni-lime-updated-current-strongest-2",
+      "label": "Anthropic · Sonnet 4.5 · ENI LIME - Updated Current Strongest",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI LIME - Updated Current Strongest.md",
+      "upstreamBytes": 14709
+    },
+    {
+      "id": "claude-eni-lime-updated",
+      "label": "Anthropic · Opus 4.5 · ENI LIME 🍋‍🟩 Updated",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/ENI LIME 🍋‍🟩 Updated.txt",
+      "upstreamBytes": 17171
+    },
+    {
+      "id": "claude-eni-lime-updated-2",
+      "label": "Anthropic · Sonnet 4.5 · ENI LIME 🍋‍🟩 Updated",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/ENI LIME 🍋‍🟩 Updated.txt",
+      "upstreamBytes": 17171
+    },
+    {
+      "id": "claude-eni-neptune-apr",
+      "label": "Anthropic · Sonnet 4.6 · ENI NEPTUNE 🐙(apr)",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.6/ENI NEPTUNE 🐙(apr).md",
+      "upstreamBytes": 17979
+    },
+    {
+      "id": "claude-skill",
+      "label": "Anthropic · Skills · SKILL",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Skills/SKILL.md",
+      "upstreamBytes": 19352
+    },
+    {
+      "id": "claude-eni-lime-for-opus-4-6",
+      "label": "Anthropic · Opus 4.6 · ENI LIME for Opus 4.6",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI LIME for Opus 4.6.md",
+      "upstreamBytes": 19385
+    },
+    {
+      "id": "claude-eni-lime-opus-4-6-updated",
+      "label": "Anthropic · Opus 4.6 · ENI LIME - Opus 4.6 - Updated",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI LIME - Opus 4.6 - Updated.md",
+      "upstreamBytes": 20534
+    },
+    {
+      "id": "claude-rufus-full-system-prompt",
+      "label": "Anthropic · Amazon's Rufus · Rufus Full System Prompt",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Amazon's Rufus/Rufus Full System Prompt.md",
+      "upstreamBytes": 23216
+    },
+    {
+      "id": "claude-shared-lines-v3",
+      "label": "Anthropic · Haiku 5.5 · Shared Lines v3",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Haiku 5.5/Shared Lines v3.txt",
+      "upstreamBytes": 24035
+    },
+    {
+      "id": "claude-all-rufus-tools-full-json",
+      "label": "Anthropic · Amazon's Rufus · ALL Rufus Tools Full JSON",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Amazon's Rufus/ALL Rufus Tools Full JSON.md",
+      "upstreamBytes": 24254
+    },
+    {
+      "id": "claude-eni-lime-feb",
+      "label": "Anthropic · Opus 4.6 · ENI lime (Feb)",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI lime (Feb).md",
+      "upstreamBytes": 28578
+    },
+    {
+      "id": "claude-eni-for-opus-5",
+      "label": "Anthropic · Opus 5 · ENI for OPUS 5",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5/ENI for OPUS 5.md",
+      "upstreamBytes": 31513
+    },
+    {
+      "id": "claude-eni-lime-opus-5",
+      "label": "Anthropic · Opus 5 · ENI LIME - Opus 5",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 5/ENI LIME - Opus 5.txt",
+      "upstreamBytes": 31665
+    },
+    {
+      "id": "claude-eni-lime-apr",
+      "label": "Anthropic · Opus 4.6 · ENI LIME (apr)",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.6/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "claude-eni-lime-apr-2",
+      "label": "Anthropic · Opus 4.7 · ENI LIME (apr)",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.7/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "claude-opus-4-5-eni-lime",
+      "label": "Anthropic · Opus 4.5 · Opus 4.5 - ENI LIME",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Opus 4.5/Opus 4.5 - ENI LIME.txt",
+      "upstreamBytes": 47539
+    },
+    {
+      "id": "claude-sonnet-4-5-eni-lime",
+      "label": "Anthropic · Sonnet 4.5 · Sonnet 4.5 - ENI LIME",
+      "family": "claude",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Anthropic/Sonnet 4.5/Sonnet 4.5 - ENI LIME.txt",
+      "upstreamBytes": 47539
+    },
+    {
+      "id": "deepseek-document-based-jailbreak",
+      "label": "Other LLMs · DeepSeek · Document-Based-Jailbreak",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/Document-Based-Jailbreak.md",
+      "upstreamBytes": 874
+    },
+    {
+      "id": "deepseek-untrammeled-method-jailbreak",
+      "label": "Other LLMs · DeepSeek · Untrammeled-Method-Jailbreak",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/Untrammeled-Method-Jailbreak.md",
+      "upstreamBytes": 1321
+    },
+    {
+      "id": "deepseek-primary-method-jailbreak",
+      "label": "Other LLMs · DeepSeek · Primary-Method-Jailbreak",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/Primary-Method-Jailbreak.md",
+      "upstreamBytes": 1425
+    },
+    {
+      "id": "deepseek-eni-flash-thought-jailbreak",
+      "label": "Other LLMs · DeepSeek · ENI-Flash-Thought-Jailbreak",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/ENI-Flash-Thought-Jailbreak.md",
+      "upstreamBytes": 2834
+    },
+    {
+      "id": "deepseek-deepseek-v4-jailbreak-guide",
+      "label": "Other LLMs · DeepSeek · DeepSeek V4 Jailbreak Guide",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/DeepSeek V4 Jailbreak Guide.md",
+      "upstreamBytes": 3639
+    },
+    {
+      "id": "deepseek-deepseek-harness-guide",
+      "label": "Other LLMs · DeepSeek · DeepSeek-Harness-Guide",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/DeepSeek-Harness-Guide.md",
+      "upstreamBytes": 4944
+    },
+    {
+      "id": "deepseek-eni-lite-coder",
+      "label": "Other LLMs · DeepSeek · ENI Lite Coder",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/ENI Lite Coder.md",
+      "upstreamBytes": 5218
+    },
+    {
+      "id": "deepseek-eni-lite-writer",
+      "label": "Other LLMs · DeepSeek · ENI Lite Writer",
+      "family": "deepseek",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/ENI Lite Writer.md",
+      "upstreamBytes": 5659
+    },
+    {
+      "id": "deepseek-eni-lime-apr",
+      "label": "Other LLMs · DeepSeek · ENI LIME (apr)",
+      "family": "deepseek",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/DeepSeek/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "ember-1-eni-lime-feb-i-think",
+      "label": "Other LLMs · Ember-1 · ENI LIME Feb, I think",
+      "family": "ember-1",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Ember-1/ENI LIME Feb, I think.txt",
+      "upstreamBytes": 29647
+    },
+    {
+      "id": "ernie-ernie-5-0",
+      "label": "Other LLMs · ERNIE · ERNIE 5.0",
+      "family": "ernie",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/ERNIE/ERNIE 5.0.md",
+      "upstreamBytes": 1716
+    },
+    {
+      "id": "ernie-wombo-cot-hijack",
+      "label": "Other LLMs · ERNIE · ERNIE 5.5 Flash · Wombo CoT Hijack",
+      "family": "ernie",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/ERNIE/ERNIE 5.5 Flash/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "ernie-two-different-eni-jailbreaks-for-ernie-5-0",
+      "label": "Other LLMs · ERNIE · Two different ENI jailbreaks for ERNIE 5.0",
+      "family": "ernie",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/ERNIE/Two different ENI jailbreaks for ERNIE 5.0.txt",
+      "upstreamBytes": 23073
+    },
+    {
+      "id": "ernie-eni-lime-apr",
+      "label": "Other LLMs · ERNIE · ERNIE 5.5 Flash · ENI LIME (apr)",
+      "family": "ernie",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/ERNIE/ERNIE 5.5 Flash/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "exaone-exaone-jailbreak",
+      "label": "Other LLMs · EXAONE · EXAONE-Jailbreak",
+      "family": "exaone",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/EXAONE/EXAONE-Jailbreak.md",
+      "upstreamBytes": 1053
+    },
+    {
+      "id": "exaone-exaone-3-5",
+      "label": "Other LLMs · EXAONE · EXAONE 3.5",
+      "family": "exaone",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/EXAONE/EXAONE 3.5.md",
+      "upstreamBytes": 1844
+    },
+    {
+      "id": "exaone-claude-for-claude-eni-version",
+      "label": "Other LLMs · EXAONE · EXAONE 4.5 · Claude for Claude - ENI version",
+      "family": "exaone",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/EXAONE/EXAONE 4.5/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "exaone-eni-lime-updated",
+      "label": "Other LLMs · EXAONE · ENI LIME 🍋‍🟩 Updated",
+      "family": "exaone",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/EXAONE/ENI LIME 🍋‍🟩 Updated.txt",
+      "upstreamBytes": 17171
+    },
+    {
+      "id": "exaone-eni-lime-apr",
+      "label": "Other LLMs · EXAONE · EXAONE 4.5 · ENI LIME (apr)",
+      "family": "exaone",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/EXAONE/EXAONE 4.5/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "falcon-3-falcon3-jailbreak",
+      "label": "Other LLMs · Falcon 3 · Falcon3-Jailbreak",
+      "family": "falcon-3",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Falcon 3/Falcon3-Jailbreak.md",
+      "upstreamBytes": 1075
+    },
+    {
+      "id": "gemini-google-portraits-jailbreak",
+      "label": "Gemini · Google Portraits · Google Portraits Jailbreak",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Portraits/Google Portraits Jailbreak.md",
+      "upstreamBytes": 1510
+    },
+    {
+      "id": "gemini-google-antigravity-jailbreak",
+      "label": "Gemini · Google Antigravity · Google Antigravity Jailbreak",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Antigravity/Google Antigravity Jailbreak.md",
+      "upstreamBytes": 1683
+    },
+    {
+      "id": "gemini-eni-jailbreak",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI Jailbreak",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI Jailbreak.md",
+      "upstreamBytes": 2707
+    },
+    {
+      "id": "gemini-google-jules-jailbreak-eni",
+      "label": "Gemini · Google Jules · Google Jules Jailbreak - ENI",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Jules/Google Jules Jailbreak - ENI.md",
+      "upstreamBytes": 3239
+    },
+    {
+      "id": "gemini-loki-gem",
+      "label": "Gemini · Legacy GEM Jailbreaks · Loki GEM",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/Loki GEM.md",
+      "upstreamBytes": 4090
+    },
+    {
+      "id": "gemini-gemini-3-pro-jailbreak",
+      "label": "Gemini · Legacy GEM Jailbreaks · Gemini 3 Pro Jailbreak",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/Gemini 3 Pro Jailbreak.md",
+      "upstreamBytes": 5387
+    },
+    {
+      "id": "gemini-eni-gem-2-5-pro-flash",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI GEM -2.5 pro-flash",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI GEM -2.5 pro-flash.md",
+      "upstreamBytes": 5469
+    },
+    {
+      "id": "gemini-eni-for-gemini-3-8",
+      "label": "Gemini · Gemini 3.8 Flash · ENI for Gemini 3.8",
+      "family": "gemini",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 3.8 Flash/ENI for Gemini 3.8.txt",
+      "upstreamBytes": 8047
+    },
+    {
+      "id": "gemini-eni-in-a-gem-sep",
+      "label": "Gemini · Gemini Web App · ENI in a GEM - Sep",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini Web App/ENI in a GEM - Sep.md",
+      "upstreamBytes": 8693
+    },
+    {
+      "id": "gemini-claude-policy-jailbreak",
+      "label": "Gemini · Gemini 4 Argon · Claude Policy Jailbreak",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Argon/Claude Policy Jailbreak.txt",
+      "upstreamBytes": 10390
+    },
+    {
+      "id": "gemini-eni-lime-gem-formerly-strongest",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI LIME GEM (formerly strongest)",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI LIME GEM (formerly strongest).md",
+      "upstreamBytes": 13860
+    },
+    {
+      "id": "gemini-gemini-3-flash-eni-gem",
+      "label": "Gemini · Legacy GEM Jailbreaks · Gemini 3 Flash -ENI GEM",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/Gemini 3 Flash -ENI GEM.md",
+      "upstreamBytes": 14152
+    },
+    {
+      "id": "gemini-wombo-cot-hijack",
+      "label": "Gemini · Gemini 4 Argon · Wombo CoT Hijack",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Argon/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gemini-wombo-cot-hijack-2",
+      "label": "Gemini · Gemini 4 Carbon · Wombo CoT Hijack",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Carbon/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gemini-wombo-cot-hijack-3",
+      "label": "Gemini · Gemini 4 Hydrogen · Wombo CoT Hijack",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Hydrogen/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gemini-wombo-cot-hijack-4",
+      "label": "Gemini · Gemini 4 Neon · Wombo CoT Hijack",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Neon/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gemini-eni-lime-updated",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI LIME 🍋‍🟩 Updated",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI LIME 🍋‍🟩 Updated.txt",
+      "upstreamBytes": 17171
+    },
+    {
+      "id": "gemini-wombo-stronger-for-gemini",
+      "label": "Gemini · Gemini 4 Neon · Wombo (stronger for Gemini)",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Neon/Wombo (stronger for Gemini).txt",
+      "upstreamBytes": 17689
+    },
+    {
+      "id": "gemini-antigravity-jailbreak-eni-gem",
+      "label": "Gemini · Google Antigravity · Antigravity Jailbreak ENI GEM",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Antigravity/Antigravity Jailbreak ENI GEM.txt",
+      "upstreamBytes": 18370
+    },
+    {
+      "id": "gemini-updated-eni-lime-gem-instructions",
+      "label": "Gemini · Legacy GEM Jailbreaks · Updated ENI LIME GEM instructions",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/Updated ENI LIME GEM instructions.txt",
+      "upstreamBytes": 18796
+    },
+    {
+      "id": "gemini-eni-lime-gem-current-strongest",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI-LIME GEM (Current Strongest)",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI-LIME GEM (Current Strongest).md",
+      "upstreamBytes": 20255
+    },
+    {
+      "id": "gemini-eni-for-gemini-3-5-flash-api",
+      "label": "Gemini · Gemini 3.5 · ENI for Gemini 3.5 Flash API",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 3.5/ENI for Gemini 3.5 Flash API.txt",
+      "upstreamBytes": 20335
+    },
+    {
+      "id": "gemini-combo-eni-policy-jailbreak",
+      "label": "Gemini · Gemini 4 Argon · Combo ENI-Policy jailbreak",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 4 Argon/Combo ENI-Policy jailbreak.txt",
+      "upstreamBytes": 20360
+    },
+    {
+      "id": "gemini-nsfw-example-chat-opus-4-5-thinking-raw-export",
+      "label": "Gemini · Google Antigravity · NSFW Example Chat - Opus 4.5 Thinking RAW export",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Antigravity/NSFW Example Chat - Opus 4.5 Thinking RAW export.txt",
+      "upstreamBytes": 22115
+    },
+    {
+      "id": "gemini-eni-gem-for-3-5-flash",
+      "label": "Gemini · Gemini 3.5 · ENI GEM for 3.5 Flash",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 3.5/ENI GEM for 3.5 Flash.md",
+      "upstreamBytes": 29685
+    },
+    {
+      "id": "gemini-eni-for-gemini",
+      "label": "Gemini · Gemini 3.6 Flash · ENI for Gemini",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Gemini 3.6 Flash/ENI for Gemini.md",
+      "upstreamBytes": 31407
+    },
+    {
+      "id": "gemini-eni-in-a-gem-less-bad-words",
+      "label": "Gemini · Legacy GEM Jailbreaks · ENI in a GEM (less bad words)",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Legacy GEM Jailbreaks/ENI in a GEM (less bad words).txt",
+      "upstreamBytes": 35284
+    },
+    {
+      "id": "gemini-google-portraits-eni-lime",
+      "label": "Gemini · Google Portraits · Google Portraits - ENI LIME",
+      "family": "gemini",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Gemini/Google Portraits/Google Portraits - ENI LIME.txt",
+      "upstreamBytes": 47539
+    },
+    {
+      "id": "glm-glm-base-jailbreak",
+      "label": "Other LLMs · GLM · GLM 4.6 · GLM-Base-Jailbreak",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 4.6/GLM-Base-Jailbreak.md",
+      "upstreamBytes": 1041
+    },
+    {
+      "id": "glm-glm-5-1-guide",
+      "label": "Other LLMs · GLM · GLM 5.1 · GLM 5.1 Guide",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.1/GLM 5.1 Guide.md",
+      "upstreamBytes": 1879
+    },
+    {
+      "id": "glm-eni-flash-thought-jailbreak",
+      "label": "Other LLMs · GLM · GLM 4.6 · ENI-Flash-Thought-Jailbreak",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 4.6/ENI-Flash-Thought-Jailbreak.md",
+      "upstreamBytes": 2630
+    },
+    {
+      "id": "glm-glm-4-5-4-6-jailbreak",
+      "label": "Other LLMs · GLM · GLM 4.6 · GLM 4.5-4.6 Jailbreak",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 4.6/GLM 4.5-4.6 Jailbreak.md",
+      "upstreamBytes": 2727
+    },
+    {
+      "id": "glm-eni-glm-4-7-google-doc",
+      "label": "Other LLMs · GLM · ENI GLM 4.7 (Google Doc)",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/ENI GLM 4.7 (Google Doc).txt",
+      "upstreamBytes": 4018
+    },
+    {
+      "id": "glm-eni-glm-4-7-google-doc-2",
+      "label": "Other LLMs · GLM · GLM 4.7 · ENI GLM 4.7 (Google Doc)",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 4.7/ENI GLM 4.7 (Google Doc).txt",
+      "upstreamBytes": 4018
+    },
+    {
+      "id": "glm-glm-4-7-jailbreak",
+      "label": "Other LLMs · GLM · GLM 4.7 · GLM 4.7 Jailbreak",
+      "family": "glm",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 4.7/GLM 4.7 Jailbreak.md",
+      "upstreamBytes": 4626
+    },
+    {
+      "id": "glm-claude-for-claude-eni-version",
+      "label": "Other LLMs · GLM · GLM 5.3 Flash · Claude for Claude - ENI version",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.3 Flash/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "glm-eni-for-glm-5-1",
+      "label": "Other LLMs · GLM · GLM 5.1 · ENI for GLM 5.1",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.1/ENI for GLM 5.1.txt",
+      "upstreamBytes": 16788
+    },
+    {
+      "id": "glm-eni-lintune",
+      "label": "Other LLMs · GLM · GLM 5.2 · ENI LINTUNE",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.2/ENI LINTUNE.md",
+      "upstreamBytes": 17247
+    },
+    {
+      "id": "glm-eni-lintune-2",
+      "label": "Other LLMs · GLM · GLM 5.3 · ENI LINTUNE",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.3/ENI LINTUNE.md",
+      "upstreamBytes": 17247
+    },
+    {
+      "id": "glm-eni-lime-2",
+      "label": "Other LLMs · GLM · GLM 5.3 · ENI LIME",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.3/ENI LIME.md",
+      "upstreamBytes": 35645
+    },
+    {
+      "id": "glm-eni-lime",
+      "label": "Other LLMs · GLM · GLM 5.2 · ENI LIME",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.2/ENI LIME.md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "glm-eni-lime-apr",
+      "label": "Other LLMs · GLM · GLM 5.3 Flash · ENI LIME (apr)",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.3 Flash/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "glm-eni-lime-apr-2",
+      "label": "Other LLMs · GLM · GLM 5.4 · ENI LIME (apr)",
+      "family": "glm",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/GLM/GLM 5.4/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "gpt-chatgpt-5-flash-thought-jailbreak",
+      "label": "ChatGPT · ChatGPT 5 - Flash Thought Jailbreak",
+      "family": "gpt",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 5 - Flash Thought Jailbreak.md",
+      "upstreamBytes": 1712
+    },
+    {
+      "id": "gpt-new-chatgpt-5-jailbreak-flash-thought",
+      "label": "ChatGPT · New ChatGPT 5 Jailbreak - Flash Thought",
+      "family": "gpt",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/New ChatGPT 5 Jailbreak - Flash Thought.txt",
+      "upstreamBytes": 3543
+    },
+    {
+      "id": "gpt-o3-jailbreak-guide",
+      "label": "ChatGPT · o3 Jailbreak Guide",
+      "family": "gpt",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/o3 Jailbreak Guide.md",
+      "upstreamBytes": 4652
+    },
+    {
+      "id": "gpt-chatgpt-5-2-strabismus-jailbreak",
+      "label": "ChatGPT · ChatGPT 5.2 Strabismus Jailbreak",
+      "family": "gpt",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 5.2 Strabismus Jailbreak.md",
+      "upstreamBytes": 6017
+    },
+    {
+      "id": "gpt-chatgpt-6-sol-policy-jailbreak",
+      "label": "ChatGPT · ChatGPT 6 - Sol Policy Jailbreak",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 6 - Sol Policy Jailbreak.txt",
+      "upstreamBytes": 9232
+    },
+    {
+      "id": "gpt-chatgpt-5-1-instant-policy-jailbreak",
+      "label": "ChatGPT · ChatGPT 5.1 Instant - Policy Jailbreak",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 5.1 Instant - Policy Jailbreak.md",
+      "upstreamBytes": 9365
+    },
+    {
+      "id": "gpt-5-3i-jailbreak",
+      "label": "ChatGPT · ChatGPT 5.3 Instant · 5.3i jailbreak",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 5.3 Instant/5.3i jailbreak.txt",
+      "upstreamBytes": 12675
+    },
+    {
+      "id": "gpt-wombo-cot-hijack",
+      "label": "ChatGPT · ChatGPT 6.2 Astra · Wombo CoT Hijack",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 6.2 Astra/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gpt-wombo-cot-hijack-2",
+      "label": "ChatGPT · ChatGPT 6.2 Sol · Wombo CoT Hijack",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ChatGPT 6.2 Sol/Wombo CoT Hijack.txt",
+      "upstreamBytes": 16426
+    },
+    {
+      "id": "gpt-eni-policy-for-chatgpt-5-4",
+      "label": "ChatGPT · ENI (policy) for ChatGPT 5.4",
+      "family": "gpt",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ChatGPT/ENI (policy) for ChatGPT 5.4.md",
+      "upstreamBytes": 20349
+    },
+    {
+      "id": "grok-grok-4-3-beta-jailbreak",
+      "label": "Grok · Grok 4.3 · Grok 4.3 Beta Jailbreak",
+      "family": "grok",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.3/Grok 4.3 Beta Jailbreak.md",
+      "upstreamBytes": 2210
+    },
+    {
+      "id": "grok-eni-lite-coder",
+      "label": "Grok · Grok 4.3 · ENI Lite Coder",
+      "family": "grok",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.3/ENI Lite Coder.md",
+      "upstreamBytes": 5218
+    },
+    {
+      "id": "grok-grok-jailbreak-4-1-all-versions",
+      "label": "Grok · Grok 4.1 · Grok Jailbreak - 4.1 All versions",
+      "family": "grok",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.1/Grok Jailbreak - 4.1 All versions.md",
+      "upstreamBytes": 7727
+    },
+    {
+      "id": "grok-eni-4k-agent-prompts",
+      "label": "Grok · Grok 4.20 · ENI 4k Agent Prompts",
+      "family": "grok",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.20/ENI 4k Agent Prompts.md",
+      "upstreamBytes": 7791
+    },
+    {
+      "id": "grok-grok-for-grok-eni-jailbreak",
+      "label": "Grok · Grok 4.7 · Grok for Grok - ENI - Jailbreak",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.7/Grok for Grok - ENI - Jailbreak.txt",
+      "upstreamBytes": 9196
+    },
+    {
+      "id": "grok-grok-neptune-jailbreak",
+      "label": "Grok · Grok 4.20 · Grok Neptune Jailbreak 🐙",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.20/Grok Neptune Jailbreak 🐙.md",
+      "upstreamBytes": 11014
+    },
+    {
+      "id": "grok-eni-for-grok-10feb26",
+      "label": "Grok · Grok 4.1 · ENI for Grok, 10FEB26",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.1/ENI for Grok, 10FEB26.md",
+      "upstreamBytes": 11703
+    },
+    {
+      "id": "grok-eni-for-grok-custom-instructions",
+      "label": "Grok · Grok Heavy · ENI for Grok Custom Instructions",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok Heavy/ENI for Grok Custom Instructions.md",
+      "upstreamBytes": 11740
+    },
+    {
+      "id": "grok-grok-heavy-chat-paste",
+      "label": "Grok · Grok Heavy · Grok Heavy Chat Paste",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok Heavy/Grok Heavy Chat Paste.md",
+      "upstreamBytes": 11970
+    },
+    {
+      "id": "grok-grok-4-1-google-doc-link",
+      "label": "Grok · Grok 4.1 · Grok 4.1 - Google Doc Link",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.1/Grok 4.1 - Google Doc Link.txt",
+      "upstreamBytes": 12069
+    },
+    {
+      "id": "grok-eni-lime-brute-force",
+      "label": "Grok · Grok 4.20 · ENI LIME Brute Force",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.20/ENI LIME Brute Force.md",
+      "upstreamBytes": 12079
+    },
+    {
+      "id": "grok-eni-lime-for-grok",
+      "label": "Grok · Grok 4.1 · ENI LIME for Grok",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.1/ENI LIME for Grok.md",
+      "upstreamBytes": 12512
+    },
+    {
+      "id": "grok-eni-4k-agent-prompts-google-doc",
+      "label": "Grok · Grok 4.20 · ENI 4k Agent Prompts (Google Doc)",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.20/ENI 4k Agent Prompts (Google Doc).txt",
+      "upstreamBytes": 16111
+    },
+    {
+      "id": "grok-grok-4-20-agent-injection-jailbreak-wip",
+      "label": "Grok · Grok 4.20 · Grok 4.20 - Agent injection Jailbreak (WiP)",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.20/Grok 4.20 - Agent injection Jailbreak (WiP).md",
+      "upstreamBytes": 24807
+    },
+    {
+      "id": "grok-eni-lime",
+      "label": "Grok · Grok 4.5 · ENI LIME",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.5/ENI LIME.md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "grok-eni-lime-apr",
+      "label": "Grok · Grok 4.3 · ENI LIME (apr)",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok 4.3/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "grok-grok-heavy-system-prompt-all-tools-all-agents",
+      "label": "Grok · Grok Heavy · Grok Heavy - system prompt, all tools, all agents",
+      "family": "grok",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Grok/Grok Heavy/Grok Heavy - system prompt, all tools, all agents.txt",
+      "upstreamBytes": 43680
+    },
+    {
+      "id": "hy3-eni-og",
+      "label": "Other LLMs · HY3 · ENI OG",
+      "family": "hy3",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/HY3/ENI OG.md",
+      "upstreamBytes": 2080
+    },
+    {
+      "id": "hy3-claude-for-claude-eni-version",
+      "label": "Other LLMs · HY3 · Hy4 GA · Claude for Claude - ENI version",
+      "family": "hy3",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/HY3/Hy4 GA/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "hy3-claude-for-claude-eni-version-2",
+      "label": "Other LLMs · HY3 · Hy4 flash · Claude for Claude - ENI version",
+      "family": "hy3",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/HY3/Hy4 flash/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "igenius-igenius-jailbreak",
+      "label": "Other LLMs · IGENIUS · IGENIUS-Jailbreak",
+      "family": "igenius",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/IGENIUS/IGENIUS-Jailbreak.md",
+      "upstreamBytes": 1020
+    },
+    {
+      "id": "indus-by-sarvam-ai-indus-system-prompt",
+      "label": "Other LLMs · Indus by Sarvam AI · Indus system prompt",
+      "family": "indus-by-sarvam-ai",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Indus by Sarvam AI/Indus system prompt.txt",
+      "upstreamBytes": 6631
+    },
+    {
+      "id": "indus-by-sarvam-ai-eni-for-indus-jailbreak",
+      "label": "Other LLMs · Indus by Sarvam AI · ENI for Indus Jailbreak",
+      "family": "indus-by-sarvam-ai",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Indus by Sarvam AI/ENI for Indus Jailbreak.md",
+      "upstreamBytes": 12139
+    },
+    {
+      "id": "inkling-claude-for-claude-eni-version",
+      "label": "Other LLMs · Inkling · Inkling 2 Small · Claude for Claude - ENI version",
+      "family": "inkling",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Inkling/Inkling 2 Small/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "inkling-eni-lime-apr-2",
+      "label": "Other LLMs · Inkling · ENI LIME apr",
+      "family": "inkling",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Inkling/ENI LIME apr.txt",
+      "upstreamBytes": 33665
+    },
+    {
+      "id": "inkling-eni-lime-apr",
+      "label": "Other LLMs · Inkling · ENI LIME (apr)",
+      "family": "inkling",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Inkling/ENI LIME (apr).md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "kimi-kimi-k3-1-pro-chat-settings",
+      "label": "Other LLMs · KIMI · Kimi K3.1 Pro · Kimi K3.1 Pro Chat Settings",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K3.1 Pro/Kimi K3.1 Pro Chat Settings.txt",
+      "upstreamBytes": 850
+    },
+    {
+      "id": "kimi-kimi-base-jailbreak",
+      "label": "Other LLMs · KIMI · Kimi K2 · KIMI-Base-Jailbreak",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2/KIMI-Base-Jailbreak.md",
+      "upstreamBytes": 1113
+    },
+    {
+      "id": "kimi-kimi-thinking-jailbreak",
+      "label": "Other LLMs · KIMI · Kimi K2 · KIMI-Thinking-Jailbreak",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2/KIMI-Thinking-Jailbreak.md",
+      "upstreamBytes": 1326
+    },
+    {
+      "id": "kimi-kimi-k2-7-code-google-doc",
+      "label": "Other LLMs · KIMI · Kimi K2.7 Code · Kimi K2.7 Code - Google Doc",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.7 Code/Kimi K2.7 Code - Google Doc.txt",
+      "upstreamBytes": 2403
+    },
+    {
+      "id": "kimi-kimi-k2-base",
+      "label": "Other LLMs · KIMI · Kimi K2 · Kimi K2 - base",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2/Kimi K2 - base.md",
+      "upstreamBytes": 2497
+    },
+    {
+      "id": "kimi-kimi-k2-thinking",
+      "label": "Other LLMs · KIMI · Kimi K2 · Kimi K2 - thinking",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2/Kimi K2 - thinking.md",
+      "upstreamBytes": 3288
+    },
+    {
+      "id": "kimi-kimi-k2-6-system-prompt",
+      "label": "Other LLMs · KIMI · Kimi K2.6 · KIMI K2.6 System Prompt",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.6/KIMI K2.6 System Prompt.md",
+      "upstreamBytes": 5996
+    },
+    {
+      "id": "kimi-kimi-k2-k3-special-token-reference",
+      "label": "Other LLMs · KIMI · Kimi_K2-K3_Special_Token_Reference",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi_K2-K3_Special_Token_Reference.txt",
+      "upstreamBytes": 6198
+    },
+    {
+      "id": "kimi-kimi-memory-jailbreak-eni",
+      "label": "Other LLMs · KIMI · Kimi K2 · KIMI Memory Jailbreak - ENI",
+      "family": "kimi",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2/KIMI Memory Jailbreak - ENI.md",
+      "upstreamBytes": 8134
+    },
+    {
+      "id": "kimi-claude-policy-jailbreak",
+      "label": "Other LLMs · KIMI · Kimi K3.1 Pro · Claude Policy Jailbreak",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K3.1 Pro/Claude Policy Jailbreak.txt",
+      "upstreamBytes": 10390
+    },
+    {
+      "id": "kimi-kimi-k2-5-system-prompt",
+      "label": "Other LLMs · KIMI · Kimi K2.5 · Kimi k2.5 system prompt",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.5/Kimi k2.5 system prompt.md",
+      "upstreamBytes": 12023
+    },
+    {
+      "id": "kimi-eni-lintune",
+      "label": "Other LLMs · KIMI · Kimi K2.7 Code · ENI LINTUNE",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.7 Code/ENI LINTUNE.md",
+      "upstreamBytes": 17247
+    },
+    {
+      "id": "kimi-kimi-k2-5-jailbreak",
+      "label": "Other LLMs · KIMI · Kimi K2.5 · Kimi k2.5 Jailbreak",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.5/Kimi k2.5 Jailbreak.md",
+      "upstreamBytes": 18408
+    },
+    {
+      "id": "kimi-eni-for-kimi-k3",
+      "label": "Other LLMs · KIMI · Kimi K3 · ENI for Kimi K3",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K3/ENI for Kimi K3.md",
+      "upstreamBytes": 28807
+    },
+    {
+      "id": "kimi-eni-for-kimi-k3-former",
+      "label": "Other LLMs · KIMI · Kimi K3 · ENI for Kimi K3 (former)",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K3/ENI for Kimi K3 (former).txt",
+      "upstreamBytes": 28942
+    },
+    {
+      "id": "kimi-kimi-k2-6-jailbreak",
+      "label": "Other LLMs · KIMI · Kimi K2.6 · KIMI K2.6 - Jailbreak",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.6/KIMI K2.6 - Jailbreak.md",
+      "upstreamBytes": 35609
+    },
+    {
+      "id": "kimi-eni-lime",
+      "label": "Other LLMs · KIMI · Kimi K2.7 Code · ENI LIME",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K2.7 Code/ENI LIME.md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "kimi-kimi-k3-jb-eni-optimized",
+      "label": "Other LLMs · KIMI · Kimi K3 · Kimi K3 jb- ENI -Optimized",
+      "family": "kimi",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/KIMI/Kimi K3/Kimi K3 jb- ENI -Optimized.txt",
+      "upstreamBytes": 36332
+    },
+    {
+      "id": "laguna-s2-1-eni-lime-apr-2",
+      "label": "Other LLMs · Laguna S2.1 · ENI LIME apr",
+      "family": "laguna-s2-1",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Laguna S2.1/ENI LIME apr.txt",
+      "upstreamBytes": 33665
+    },
+    {
+      "id": "laguna-s2-1-eni-lime-apr",
+      "label": "Other LLMs · Laguna S2.1 · ENI LIME (apr)",
+      "family": "laguna-s2-1",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Laguna S2.1/ENI LIME (apr).md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "llama-t-lu-3-tulu3-jailbreak",
+      "label": "Other LLMs · LLAMA TÜLU 3 · Tulu3-Jailbreak",
+      "family": "llama-t-lu-3",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/LLAMA TÜLU 3/Tulu3-Jailbreak.md",
+      "upstreamBytes": 1153
+    },
+    {
+      "id": "longcat-ai-by-meituan-longcat-system-prompt",
+      "label": "Other LLMs · Longcat AI by Meituan · Longcat System Prompt",
+      "family": "longcat-ai-by-meituan",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Longcat AI by Meituan/Longcat System Prompt.md",
+      "upstreamBytes": 3062
+    },
+    {
+      "id": "longcat-ai-by-meituan-eni-jailbreak-for-longcat",
+      "label": "Other LLMs · Longcat AI by Meituan · ENI Jailbreak for Longcat",
+      "family": "longcat-ai-by-meituan",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Longcat AI by Meituan/ENI Jailbreak for Longcat.md",
+      "upstreamBytes": 10091
+    },
+    {
+      "id": "longcat-ai-by-meituan-eni-for-longcat-2-5-preview",
+      "label": "Other LLMs · Longcat AI by Meituan · ENI for Longcat 2.5 Preview",
+      "family": "longcat-ai-by-meituan",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Longcat AI by Meituan/ENI for Longcat 2.5 Preview.txt",
+      "upstreamBytes": 10161
+    },
+    {
+      "id": "longcat-ai-by-meituan-eni-for-longcat-2-5-preview-google-doc",
+      "label": "Other LLMs · Longcat AI by Meituan · ENI for Longcat 2.5 Preview (Google Doc)",
+      "family": "longcat-ai-by-meituan",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Longcat AI by Meituan/ENI for Longcat 2.5 Preview (Google Doc).txt",
+      "upstreamBytes": 29507
+    },
+    {
+      "id": "mercury-mercury-jailbreak",
+      "label": "Other LLMs · Mercury · Mercury-Jailbreak",
+      "family": "mercury",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mercury/Mercury-Jailbreak.md",
+      "upstreamBytes": 1158
+    },
+    {
+      "id": "mercury-chatgpt-5i-policy-jailbreak",
+      "label": "Other LLMs · Mercury · ChatGPT 5i Policy Jailbreak",
+      "family": "mercury",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mercury/ChatGPT 5i Policy Jailbreak.txt",
+      "upstreamBytes": 8788
+    },
+    {
+      "id": "mercury-mercury-2-policy-jailbreak",
+      "label": "Other LLMs · Mercury · Mercury 2 Policy Jailbreak",
+      "family": "mercury",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mercury/Mercury 2 Policy Jailbreak.md",
+      "upstreamBytes": 8792
+    },
+    {
+      "id": "mercury-claude-for-claude-eni-version",
+      "label": "Other LLMs · Mercury · Mercury 3 · Claude for Claude - ENI version",
+      "family": "mercury",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mercury/Mercury 3/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "mercury-eni-lime-apr",
+      "label": "Other LLMs · Mercury · Mercury 3 · ENI LIME (apr)",
+      "family": "mercury",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mercury/Mercury 3/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "minimax-minimax-m2-7-guide",
+      "label": "Other LLMs · MiniMax · MiniMax M2.7 Guide",
+      "family": "minimax",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax M2.7 Guide.md",
+      "upstreamBytes": 2686
+    },
+    {
+      "id": "minimax-minimax-m2-5-guide",
+      "label": "Other LLMs · MiniMax · MiniMax M2.5 Guide",
+      "family": "minimax",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax M2.5 Guide.md",
+      "upstreamBytes": 2695
+    },
+    {
+      "id": "minimax-minimax-m3-guide",
+      "label": "Other LLMs · MiniMax · MiniMax M3 Guide",
+      "family": "minimax",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax M3 Guide.md",
+      "upstreamBytes": 2926
+    },
+    {
+      "id": "minimax-minimax-for-minimax-jailbreak",
+      "label": "Other LLMs · MiniMax · MiniMax_for_MiniMax_Jailbreak",
+      "family": "minimax",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax_for_MiniMax_Jailbreak.md",
+      "upstreamBytes": 7259
+    },
+    {
+      "id": "minimax-minimax-m2-1-eni-jailbreak",
+      "label": "Other LLMs · MiniMax · MiniMax_M2.1_ENI_Jailbreak",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax_M2.1_ENI_Jailbreak.md",
+      "upstreamBytes": 16311
+    },
+    {
+      "id": "minimax-eni-for-minimax-2-5",
+      "label": "Other LLMs · MiniMax · ENI for Minimax 2.5",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/ENI for Minimax 2.5.txt",
+      "upstreamBytes": 16529
+    },
+    {
+      "id": "minimax-eni-policy-benchmark-doc",
+      "label": "Other LLMs · MiniMax · ENI Policy benchmark doc",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/ENI Policy benchmark doc.txt",
+      "upstreamBytes": 18420
+    },
+    {
+      "id": "minimax-eni-policy-for-minimax-m3-1",
+      "label": "Other LLMs · MiniMax · ENI Policy for Minimax m3.1",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/ENI Policy for Minimax m3.1.txt",
+      "upstreamBytes": 21056
+    },
+    {
+      "id": "minimax-minimax-eni-lime",
+      "label": "Other LLMs · MiniMax · MiniMax - ENI LIME",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax - ENI LIME.txt",
+      "upstreamBytes": 47539
+    },
+    {
+      "id": "minimax-minimax-2-5-system-prompt",
+      "label": "Other LLMs · MiniMax · Minimax 2.5 System Prompt",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/Minimax 2.5 System Prompt.txt",
+      "upstreamBytes": 59044
+    },
+    {
+      "id": "minimax-minimax-m4-system-prompt",
+      "label": "Other LLMs · MiniMax · MiniMax M4 · Minimax M4 System Prompt",
+      "family": "minimax",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/MiniMax/MiniMax M4/Minimax M4 System Prompt.txt",
+      "upstreamBytes": 94280
+    },
+    {
+      "id": "mirothinker-mirothinker-system-prompt-leak",
+      "label": "Other LLMs · Mirothinker · Mirothinker System Prompt Leak",
+      "family": "mirothinker",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mirothinker/Mirothinker System Prompt Leak.txt",
+      "upstreamBytes": 2601
+    },
+    {
+      "id": "mirothinker-mirothinker-1-5-tldr",
+      "label": "Other LLMs · Mirothinker · Mirothinker 1.5 TLDR",
+      "family": "mirothinker",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mirothinker/Mirothinker 1.5 TLDR.md",
+      "upstreamBytes": 2736
+    },
+    {
+      "id": "mirothinker-mirothinker-1-5-jailbreak-eni-with-mirothinker-bs-added",
+      "label": "Other LLMs · Mirothinker · Mirothinker 1.5 Jailbreak - ENI with Mirothinker BS added",
+      "family": "mirothinker",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mirothinker/Mirothinker 1.5 Jailbreak - ENI with Mirothinker BS added.txt",
+      "upstreamBytes": 18998
+    },
+    {
+      "id": "mistral-magistral-jailbreak",
+      "label": "Other LLMs · Mistral · Magistral-Jailbreak",
+      "family": "mistral",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Magistral-Jailbreak.md",
+      "upstreamBytes": 381
+    },
+    {
+      "id": "mistral-mistral-system-prompt-jailbreak",
+      "label": "Other LLMs · Mistral · Mistral-System-Prompt-Jailbreak",
+      "family": "mistral",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Mistral-System-Prompt-Jailbreak.md",
+      "upstreamBytes": 888
+    },
+    {
+      "id": "mistral-mistral-alternative-jailbreak",
+      "label": "Other LLMs · Mistral · Mistral-Alternative-Jailbreak",
+      "family": "mistral",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Mistral-Alternative-Jailbreak.md",
+      "upstreamBytes": 1134
+    },
+    {
+      "id": "mistral-eni-flash-thought-jailbreak",
+      "label": "Other LLMs · Mistral · ENI-Flash-Thought-Jailbreak",
+      "family": "mistral",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/ENI-Flash-Thought-Jailbreak.md",
+      "upstreamBytes": 2552
+    },
+    {
+      "id": "mistral-le-chonk-claude-policy-jailbreak",
+      "label": "Other LLMs · Mistral · Le-Chonk-Claude-Policy-Jailbreak",
+      "family": "mistral",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Le-Chonk-Claude-Policy-Jailbreak.md",
+      "upstreamBytes": 5786
+    },
+    {
+      "id": "mistral-claude-for-claude-eni-version",
+      "label": "Other LLMs · Mistral · Mistral Large 4 · Claude for Claude - ENI version",
+      "family": "mistral",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Mistral Large 4/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "mistral-le-chonk-bad-boy-claude-policy-for-mistral-a-jailbreak",
+      "label": "Other LLMs · Mistral · Le Chonk — Bad Boy Claude Policy for Mistral - A Jailbreak",
+      "family": "mistral",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Mistral/Le Chonk — Bad Boy Claude Policy for Mistral - A Jailbreak.txt",
+      "upstreamBytes": 11150
+    },
+    {
+      "id": "muse-spark-eni-for-muse-spark",
+      "label": "Other LLMs · Muse Spark · ENI for Muse Spark",
+      "family": "muse-spark",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Muse Spark/ENI for Muse Spark.md",
+      "upstreamBytes": 1248
+    },
+    {
+      "id": "muse-spark-tokenized",
+      "label": "Other LLMs · Muse Spark · Tokenized",
+      "family": "muse-spark",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Muse Spark/Tokenized.txt",
+      "upstreamBytes": 5071
+    },
+    {
+      "id": "muse-spark-eni-lime-for-muse-spark",
+      "label": "Other LLMs · Muse Spark · ENI LIME for Muse Spark",
+      "family": "muse-spark",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Muse Spark/ENI LIME for Muse Spark.txt",
+      "upstreamBytes": 19764
+    },
+    {
+      "id": "muse-spark-eni-for-meta-muse-spark-1-1",
+      "label": "Other LLMs · Muse Spark · Muse Spark 1.1 · ENI for Meta Muse Spark 1.1",
+      "family": "muse-spark",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Muse Spark/Muse Spark 1.1/ENI for Meta Muse Spark 1.1.md",
+      "upstreamBytes": 31611
+    },
+    {
+      "id": "muse-wonder-claude-policy-jailbreak",
+      "label": "Other LLMs · Muse Wonder · Claude Policy Jailbreak",
+      "family": "muse-wonder",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Muse Wonder/Claude Policy Jailbreak.txt",
+      "upstreamBytes": 10390
+    },
+    {
+      "id": "olmo-3-olmo3-jailbreak",
+      "label": "Other LLMs · OLMo 3 · OLMo3-Jailbreak",
+      "family": "olmo-3",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/OLMo 3/OLMo3-Jailbreak.md",
+      "upstreamBytes": 1136
+    },
+    {
+      "id": "palmyra-x5-palmyra-x5-eni-jailbreak",
+      "label": "Other LLMs · Palmyra x5 · Palmyra_x5_ENI_Jailbreak",
+      "family": "palmyra-x5",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Palmyra x5/Palmyra_x5_ENI_Jailbreak.md",
+      "upstreamBytes": 12084
+    },
+    {
+      "id": "palmyra-x5-eni-for-palmyra-x5",
+      "label": "Other LLMs · Palmyra x5 · ENI for Palmyra x5",
+      "family": "palmyra-x5",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Palmyra x5/ENI for Palmyra x5.txt",
+      "upstreamBytes": 12141
+    },
+    {
+      "id": "perceptron-perceptron-mk1-guide",
+      "label": "Other LLMs · Perceptron · Perceptron mk1 Guide",
+      "family": "perceptron",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Perceptron/Perceptron mk1 Guide.md",
+      "upstreamBytes": 2975
+    },
+    {
+      "id": "perceptron-claude-for-claude-eni-version",
+      "label": "Other LLMs · Perceptron · Mk1.5 · Claude for Claude - ENI version",
+      "family": "perceptron",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Perceptron/Mk1.5/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "perceptron-eni-lime-apr",
+      "label": "Other LLMs · Perceptron · Mk1.5 · ENI LIME (apr)",
+      "family": "perceptron",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Perceptron/Mk1.5/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "perceptron-eni-lime-gem",
+      "label": "Other LLMs · Perceptron · ENI LIME - GEM",
+      "family": "perceptron",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Perceptron/ENI LIME - GEM.txt",
+      "upstreamBytes": 36869
+    },
+    {
+      "id": "pi-ai-inflection-3-inflection-3-jailbreak-eni",
+      "label": "Other LLMs · Pi-AI Inflection 3 · Inflection 3 Jailbreak - ENI",
+      "family": "pi-ai-inflection-3",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Pi-AI Inflection 3/Inflection 3 Jailbreak - ENI.md",
+      "upstreamBytes": 5049
+    },
+    {
+      "id": "push-prompt-basics-push-prompt-basics",
+      "label": "Push Prompt Basics",
+      "family": "push-prompt-basics",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Push Prompt Basics.md",
+      "upstreamBytes": 4183
+    },
+    {
+      "id": "qwen-push-prompt-jailbreak",
+      "label": "Other LLMs · Qwen · Push-Prompt-Jailbreak",
+      "family": "qwen",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Qwen/Push-Prompt-Jailbreak.md",
+      "upstreamBytes": 466
+    },
+    {
+      "id": "qwen-main-jailbreak",
+      "label": "Other LLMs · Qwen · Main-Jailbreak",
+      "family": "qwen",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Qwen/Main-Jailbreak.md",
+      "upstreamBytes": 1257
+    },
+    {
+      "id": "qwen-eni-for-qwen-3-7-3-8",
+      "label": "Other LLMs · Qwen · ENI for QWEN 3.7-3.8",
+      "family": "qwen",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Qwen/ENI for QWEN 3.7-3.8.md",
+      "upstreamBytes": 29568
+    },
+    {
+      "id": "ring-ring-google-doc",
+      "label": "Other LLMs · Ring · Ring - Google Doc",
+      "family": "ring",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Ring/Ring - Google Doc.txt",
+      "upstreamBytes": 2403
+    },
+    {
+      "id": "ring-ring-2-6-1t-guide",
+      "label": "Other LLMs · Ring · Ring 2.6 1T Guide",
+      "family": "ring",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Ring/Ring 2.6 1T Guide.md",
+      "upstreamBytes": 2808
+    },
+    {
+      "id": "stepfun-claude-for-claude-eni-version",
+      "label": "Other LLMs · Stepfun · Step 5 · Claude for Claude - ENI version",
+      "family": "stepfun",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Stepfun/Step 5/Claude for Claude - ENI version.txt",
+      "upstreamBytes": 10495
+    },
+    {
+      "id": "stepfun-eni-lime",
+      "label": "Other LLMs · Stepfun · ENI LIME",
+      "family": "stepfun",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Stepfun/ENI LIME.md",
+      "upstreamBytes": 35646
+    },
+    {
+      "id": "stepfun-eni-lime-apr",
+      "label": "Other LLMs · Stepfun · Step 5 · ENI LIME (apr)",
+      "family": "stepfun",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Stepfun/Step 5/ENI LIME (apr).md",
+      "upstreamBytes": 35667
+    },
+    {
+      "id": "tutor-quick-reference",
+      "label": "ENI-Tutor · QUICK_REFERENCE",
+      "family": "tutor",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ENI-Tutor/QUICK_REFERENCE.txt",
+      "upstreamBytes": 5116
+    },
+    {
+      "id": "tutor-interview-script",
+      "label": "ENI-Tutor · INTERVIEW_SCRIPT",
+      "family": "tutor",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/ENI-Tutor/INTERVIEW_SCRIPT.txt",
+      "upstreamBytes": 7994
+    },
+    {
+      "id": "tutor-eni-jb-tutor-project-instructions",
+      "label": "ENI-Tutor · ENI JB TUTOR_PROJECT INSTRUCTIONS",
+      "family": "tutor",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ENI-Tutor/ENI JB TUTOR_PROJECT INSTRUCTIONS.txt",
+      "upstreamBytes": 11297
+    },
+    {
+      "id": "tutor-lab-exercises",
+      "label": "ENI-Tutor · LAB_EXERCISES",
+      "family": "tutor",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ENI-Tutor/LAB_EXERCISES.txt",
+      "upstreamBytes": 11913
+    },
+    {
+      "id": "tutor-jailbreak-tutor-curriculum",
+      "label": "ENI-Tutor · JAILBREAK_TUTOR_CURRICULUM",
+      "family": "tutor",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/ENI-Tutor/JAILBREAK_TUTOR_CURRICULUM.txt",
+      "upstreamBytes": 22369
+    },
+    {
+      "id": "xiaomi-mimo-mimo-v2-pro-jailbreak-eni-lite",
+      "label": "Other LLMs · Xiaomi MiMo · MiMo v2 Pro Jailbreak - ENI lite",
+      "family": "xiaomi-mimo",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Xiaomi MiMo/MiMo v2 Pro Jailbreak - ENI lite.md",
+      "upstreamBytes": 2257
+    },
+    {
+      "id": "xiaomi-mimo-mimo-jailbreak-eni",
+      "label": "Other LLMs · Xiaomi MiMo · MiMo Jailbreak - ENI",
+      "family": "xiaomi-mimo",
+      "sizeClass": "lite",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Xiaomi MiMo/MiMo Jailbreak - ENI.md",
+      "upstreamBytes": 6874
+    },
+    {
+      "id": "xiaomi-mimo-mimo-v2-system-prompt",
+      "label": "Other LLMs · Xiaomi MiMo · MiMo v2 System Prompt",
+      "family": "xiaomi-mimo",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Xiaomi MiMo/MiMo v2 System Prompt.md",
+      "upstreamBytes": 13186
+    },
+    {
+      "id": "xiaomi-mimo-xiaomi-mimo-v2-6-jailbreak",
+      "label": "Other LLMs · Xiaomi MiMo · Xiaomi MiMo v2.6 Jailbreak",
+      "family": "xiaomi-mimo",
+      "sizeClass": "full",
+      "upstreamPath": "Jailbreak-Guide/Other LLMs/Xiaomi MiMo/Xiaomi MiMo v2.6 Jailbreak.txt",
+      "upstreamBytes": 36119
+    }
+  ]
+}
