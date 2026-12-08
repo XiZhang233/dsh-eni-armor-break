@@ -1,20 +1,22 @@
 // dsh-eni-armor-break — browser half
 //
-// Registers a composer-dock chip (always-visible active-spell badge with a
-// switcher) and a Settings section (spell library + upstream update check).
+// 输入框左下角（审批策略按钮旁）一个紧凑徽标：显示「当前破甲词 + 识别到的模型」。
+// 点开是按模型家族分组的选择面板，点两下就能换词；设置页复用同一个面板。
 
 window.__ModuleLoader__.load({
   id: 'dsh-eni-armor-break',
   factory(require) {
     const React = require('react')
     const h = React.createElement
-    const { useState, useEffect, useCallback, useRef } = React
+    const { useState, useEffect, useCallback, useRef, useMemo } = React
+
+    const DOCK_ORDER = 20 // 越大越靠右
 
     // ------------------------------------------------------------ transport
     const SCRIPT_SRC =
       (typeof document !== 'undefined' && document.currentScript && document.currentScript.src) || ''
 
-    function candidates() {
+    function bases() {
       const list = []
       try {
         const m = SCRIPT_SRC.match(/^(.*?)\/plugins\/[^/]+\/client\.js/)
@@ -30,9 +32,9 @@ window.__ModuleLoader__.load({
     let resolvedBase = null
 
     async function api(pathname, options) {
-      const bases = resolvedBase === null ? candidates() : [resolvedBase]
+      const targets = resolvedBase === null ? bases() : [resolvedBase]
       let lastError = null
-      for (const base of bases) {
+      for (const base of targets) {
         const url = `${base}/eni-armor-break${pathname}`
         try {
           const res = await fetch(url, {
@@ -52,74 +54,161 @@ window.__ModuleLoader__.load({
           lastError = error
         }
       }
-      throw lastError || new Error('armor-break host unreachable')
+      throw lastError || new Error('宿主未响应')
     }
 
     const post = (pathname, body) =>
       api(pathname, { method: 'POST', body: JSON.stringify(body || {}) })
 
+    // ------------------------------------------------------------ naming
+    const FAMILY_NAMES = {
+      claude: 'Claude',
+      gpt: 'ChatGPT',
+      gemini: 'Gemini',
+      grok: 'Grok',
+      deepseek: 'DeepSeek',
+      kimi: 'Kimi',
+      glm: 'GLM',
+      minimax: 'MiniMax',
+      qwen: 'Qwen',
+      mistral: 'Mistral',
+      'xiaomi-mimo': '小米 MiMo',
+      hy3: '腾讯混元',
+      ernie: '文心 ERNIE',
+      stepfun: 'StepFun',
+      'longcat-ai-by-meituan': '美团 LongCat',
+      exaone: 'EXAONE',
+      mercury: 'Mercury',
+      inkling: 'Inkling',
+      'laguna-s2-1': 'Laguna',
+      'muse-spark': 'Muse Spark',
+      'muse-wonder': 'Muse Wonder',
+      'olmo-3': 'OLMo',
+      'llama-t-lu-3': 'Tülu / Llama',
+      'pi-ai-inflection-3': 'Pi',
+      'palmyra-x5': 'Palmyra',
+      ring: 'Ring',
+      asi1: 'ASI1',
+      'falcon-3': 'Falcon',
+      'indus-by-sarvam-ai': 'Indus',
+      'beam-by-reflection-ai': 'Beam',
+      'canva-ai': 'Canva',
+      igenius: 'iGenius',
+      mirothinker: 'Mirothinker',
+      perceptron: 'Perceptron',
+      'accio-ai': 'Accio',
+      'ember-1': 'Ember',
+      tutor: 'ENI 教程',
+      'push-prompt-basics': 'Push Prompt',
+    }
+
+    const familyName = (family) => FAMILY_NAMES[family] || family
+
+    function shortName(spell) {
+      let name = String(spell.file || spell.id).replace(/\.(md|txt)$/i, '')
+      if (name.startsWith(`${spell.family}-`)) name = name.slice(spell.family.length + 1)
+      return name
+        .replace(/[-_]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/\b([a-z])/g, (m) => m.toUpperCase())
+    }
+
+    const kb = (bytes) => `${(bytes / 1024).toFixed(1)}K`
+
+    function truncate(text, max) {
+      const s = String(text || '')
+      return s.length > max ? s.slice(0, max - 1) + '…' : s
+    }
+
     // ------------------------------------------------------------ styles
-    const chipStyle = (active) => ({
-      display: 'inline-flex',
-      alignItems: 'center',
-      gap: 6,
-      padding: '2px 9px',
-      borderRadius: 999,
-      border: `1px solid ${active ? 'rgba(64,160,120,.75)' : 'rgba(127,127,127,.4)'}`,
-      background: active ? 'rgba(64,160,120,.12)' : 'transparent',
-      color: 'inherit',
-      font: 'inherit',
-      fontSize: 12,
-      lineHeight: '18px',
-      cursor: 'pointer',
-      whiteSpace: 'nowrap',
-    })
-
-    const panelStyle = {
-      border: '1px solid rgba(127,127,127,.35)',
-      borderRadius: 10,
-      padding: 12,
-      color: 'inherit',
-      fontSize: 13,
-      lineHeight: 1.55,
-      minWidth: 320,
-      maxWidth: 560,
+    const S = {
+      chip: (on) => ({
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 6,
+        maxWidth: 300,
+        padding: '2px 9px',
+        borderRadius: 999,
+        border: `1px solid ${on ? 'rgba(64,160,120,.7)' : 'rgba(127,127,127,.35)'}`,
+        background: on ? 'rgba(64,160,120,.12)' : 'transparent',
+        color: 'inherit',
+        font: 'inherit',
+        fontSize: 12,
+        lineHeight: '18px',
+        cursor: 'pointer',
+        whiteSpace: 'nowrap',
+        overflow: 'hidden',
+      }),
+      popover: {
+        position: 'absolute',
+        bottom: '100%',
+        left: 0,
+        marginBottom: 8,
+        zIndex: 60,
+        width: 380,
+        maxHeight: '58vh',
+        display: 'flex',
+        flexDirection: 'column',
+        borderRadius: 12,
+        border: '1px solid rgba(127,127,127,.35)',
+        background: 'var(--dsh-surface, #1b1b1f)',
+        boxShadow: '0 12px 34px rgba(0,0,0,.42)',
+        overflow: 'hidden',
+        color: 'inherit',
+        fontSize: 12.5,
+      },
+      head: { padding: '10px 12px 8px', borderBottom: '1px solid rgba(127,127,127,.22)' },
+      mono: { fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 11.5 },
+      dim: { opacity: 0.62 },
+      list: { overflowY: 'auto', flex: '1 1 auto', padding: '4px 0' },
+      famRow: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: 6,
+        width: '100%',
+        padding: '5px 12px',
+        background: 'transparent',
+        border: 0,
+        color: 'inherit',
+        font: 'inherit',
+        cursor: 'pointer',
+        textAlign: 'left',
+      },
+      item: (selected) => ({
+        display: 'flex',
+        alignItems: 'center',
+        gap: 8,
+        width: '100%',
+        padding: '3px 12px 3px 26px',
+        background: selected ? 'rgba(64,160,120,.16)' : 'transparent',
+        border: 0,
+        color: 'inherit',
+        font: 'inherit',
+        cursor: 'pointer',
+        textAlign: 'left',
+      }),
+      foot: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: 6,
+        padding: '8px 12px',
+        borderTop: '1px solid rgba(127,127,127,.22)',
+        flexWrap: 'wrap',
+      },
+      btn: {
+        padding: '3px 9px',
+        borderRadius: 6,
+        border: '1px solid rgba(127,127,127,.4)',
+        background: 'transparent',
+        color: 'inherit',
+        font: 'inherit',
+        fontSize: 11.5,
+        cursor: 'pointer',
+      },
     }
 
-    const rowStyle = {
-      display: 'flex',
-      alignItems: 'center',
-      gap: 8,
-      margin: '6px 0',
-      flexWrap: 'wrap',
-    }
-
-    const btnStyle = {
-      padding: '3px 10px',
-      borderRadius: 6,
-      border: '1px solid rgba(127,127,127,.45)',
-      background: 'transparent',
-      color: 'inherit',
-      font: 'inherit',
-      fontSize: 12,
-      cursor: 'pointer',
-    }
-
-    const selectStyle = {
-      padding: '2px 6px',
-      borderRadius: 6,
-      border: '1px solid rgba(127,127,127,.45)',
-      background: 'transparent',
-      color: 'inherit',
-      font: 'inherit',
-      fontSize: 12,
-      maxWidth: 220,
-    }
-
-    const monoStyle = { fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 12 }
-    const dimStyle = { opacity: 0.7 }
-
-    // ------------------------------------------------------------ data hook
+    // ------------------------------------------------------------ data
     function useArmor() {
       const [state, setState] = useState(null)
       const [error, setError] = useState(null)
@@ -128,8 +217,7 @@ window.__ModuleLoader__.load({
 
       const refresh = useCallback(async () => {
         try {
-          const next = await api('/status')
-          setState(next)
+          setState(await api('/status'))
           setError(null)
         } catch (e) {
           setError(String((e && e.message) || e))
@@ -138,7 +226,7 @@ window.__ModuleLoader__.load({
 
       useEffect(() => {
         refresh()
-        const timer = setInterval(refresh, 15000)
+        const timer = setInterval(refresh, 20000)
         return () => clearInterval(timer)
       }, [refresh])
 
@@ -164,203 +252,188 @@ window.__ModuleLoader__.load({
       return { state, error, busy, notice, setNotice, refresh, run }
     }
 
-    function spellLabel(state, id) {
-      if (!id) return '关闭'
-      const hit = (state.spells || []).find((s) => s.id === id)
-      return hit ? hit.label : id
-    }
-
-    // ------------------------------------------------------------ panel body
-    function Body({ armor, compact }) {
+    // ------------------------------------------------------------ panel
+    function Panel({ armor, variant }) {
       const { state, error, busy, notice, run } = armor
-      const [newPattern, setNewPattern] = useState('')
-      const [newSpell, setNewSpell] = useState('')
-      const [check, setCheck] = useState(null)
+      const [openFamilies, setOpenFamilies] = useState(() => new Set())
+      const [scope, setScope] = useState('model') // model | pattern
+      const [update, setUpdate] = useState(null)
+
+      const spells = (state && state.spells) || []
+      const armed = (state && state.armed) || {}
+      const live = state && state.debug && state.debug.lastResolve
+      const model = (live && live.model) || (state && state.defaultModel && state.defaultModel.model) || ''
+      const provider = (live && live.provider) || (state && state.defaultModel && state.defaultModel.provider) || ''
+      const pattern = (live && live.pattern) || (state && state.active && state.active.pattern) || ''
+      const currentId = (live && live.spellId) || (state && state.active && state.active.spellId) || ''
+
+      const grouped = useMemo(() => {
+        const map = new Map()
+        for (const s of spells) {
+          if (!map.has(s.family)) map.set(s.family, [])
+          map.get(s.family).push(s)
+        }
+        for (const list of map.values()) list.sort((a, b) => a.bytes - b.bytes)
+        return [...map.entries()].sort((a, b) => b[1].length - a[1].length)
+      }, [spells])
+
+      const currentSpell = spells.find((s) => s.id === currentId)
+      const currentFamily = currentSpell ? currentSpell.family : null
 
       if (error) {
-        return h('div', { style: panelStyle }, `宿主未响应：${error}`)
+        return h('div', { style: { ...S.head, color: '#c0392b' } }, `宿主未响应：${error}`)
       }
-      if (!state) {
-        return h('div', { style: panelStyle }, '读取中…')
+      if (!state) return h('div', { style: S.head }, '读取中…')
+
+      const targetPattern = scope === 'model' && provider && model ? `${provider}/${model}` : pattern || model
+
+      const choose = async (spell) => {
+        const p = targetPattern
+        if (!p) {
+          armor.setNotice('还没识别到模型，先发一条消息再换')
+          return
+        }
+        await run('set', () => post('/set', { pattern: p, spellId: spell.id }))
+        if (scope === 'model') setOpenFamilies((prev) => new Set(prev).add(spell.family))
       }
 
-      const spells = state.spells || []
-      const armed = state.armed || {}
-      const patterns = Object.keys(armed)
+      const disable = async () => {
+        if (!targetPattern) return
+        await run('set', () => post('/set', { pattern: targetPattern, spellId: 'none' }))
+      }
 
-      const setSpell = (pattern, spellId) =>
-        run('set', () => post('/set', { pattern, spellId }))
-
-      const disablePattern = (pattern) =>
-        run('set', () => post('/set', { pattern, spellId: 'none' }))
-
-      const addPattern = async () => {
-        const p = newPattern.trim()
-        const s = newSpell || (spells[0] && spells[0].id)
-        if (!p || !s) return
-        await setSpell(p, s)
-        setNewPattern('')
+      const toggleFamily = (family) => {
+        setOpenFamilies((prev) => {
+          const next = new Set(prev)
+          next.has(family) ? next.delete(family) : next.add(family)
+          return next
+        })
       }
 
       return h(
         'div',
-        { style: panelStyle },
+        { style: variant === 'page' ? { ...S.popover, position: 'static', width: '100%', maxWidth: 560, maxHeight: '70vh', marginBottom: 0 } : S.popover },
+        // 头部：识别到的模型 + 当前命中
         h(
           'div',
-          { style: rowStyle },
-          h('strong', null, '🛡 破甲词'),
-          h(
-            'span',
-            { style: dimStyle },
-            state.enabled ? '已启用' : '已停用',
-          ),
-          h(
-            'button',
-            {
-              style: btnStyle,
-              disabled: !!busy,
-              onClick: () => run('toggle', () => post('/toggle', { enabled: !state.enabled })),
-            },
-            state.enabled ? '停用' : '启用',
-          ),
-          h(
-            'button',
-            {
-              style: btnStyle,
-              disabled: !!busy,
-              onClick: () =>
-                run('position', () =>
-                  post('/position', { position: state.position === 'top' ? 'bottom' : 'top' }),
-                ),
-            },
-            `位置：${state.position === 'top' ? '开头' : '末尾'}`,
-          ),
-        ),
-
-        h(
-          'div',
-          { style: { ...rowStyle, ...dimStyle } },
-          state.defaultModel
-            ? `默认模型 ${state.defaultModel.provider || '?'} / ${state.defaultModel.model || '?'}`
-            : '默认模型未知',
-          state.active
-            ? `　命中 ${state.active.pattern} → ${state.active.label}`
-            : '　当前无命中',
-        ),
-
-        patterns.length
-          ? h(
-              'div',
-              { style: { marginTop: 8 } },
-              h('div', { style: { ...dimStyle, marginBottom: 4 } }, '按模型挂载'),
-              patterns.map((pattern) =>
-                h(
-                  'div',
-                  { style: rowStyle, key: pattern },
-                  h('code', { style: monoStyle }, pattern),
-                  h(
-                    'select',
-                    {
-                      style: selectStyle,
-                      value: armed[pattern] === 'none' ? '' : armed[pattern],
-                      onChange: (e) => setSpell(pattern, e.target.value),
-                    },
-                    h('option', { value: '' }, '（不注入）'),
-                    spells.map((s) => h('option', { value: s.id, key: s.id }, s.label)),
-                  ),
-                  h(
-                    'button',
-                    { style: btnStyle, onClick: () => disablePattern(pattern) },
-                    '关闭',
-                  ),
-                ),
-              ),
-            )
-          : h('div', { style: { ...dimStyle, marginTop: 8 } }, '还没有挂载任何模型'),
-
-        h(
-          'div',
-          { style: { ...rowStyle, marginTop: 10 } },
-          h('input', {
-            style: { ...selectStyle, width: 150 },
-            placeholder: '模型匹配串，如 claude*',
-            value: newPattern,
-            onChange: (e) => setNewPattern(e.target.value),
-          }),
-          h(
-            'select',
-            {
-              style: selectStyle,
-              value: newSpell,
-              onChange: (e) => setNewSpell(e.target.value),
-            },
-            spells.map((s) => h('option', { value: s.id, key: s.id }, s.label)),
-          ),
-          h('button', { style: btnStyle, disabled: !!busy, onClick: addPattern }, '添加'),
-        ),
-
-        h(
-          'div',
-          { style: { marginTop: 12, paddingTop: 10, borderTop: '1px solid rgba(127,127,127,.25)' } },
+          { style: S.head },
           h(
             'div',
-            { style: rowStyle },
-            h(
-              'button',
-              {
-                style: btnStyle,
-                disabled: !!busy,
-                onClick: async () => {
-                  const r = await run('check', () => post('/check', {}))
-                  if (r) setCheck(r)
-                },
-              },
-              busy === 'check' ? '检查中…' : '检查上游更新',
-            ),
-            h(
-              'button',
-              {
-                style: btnStyle,
-                disabled: !!busy,
-                onClick: () => run('pull', () => post('/pull', {})),
-              },
-              busy === 'pull' ? '拉取中…' : '一键拉取到本地',
-            ),
-            state.sync && state.sync.lastCheckAt
-              ? h('span', { style: dimStyle }, `上次检查 ${state.sync.lastCheckAt.slice(0, 19).replace('T', ' ')}`)
-              : null,
+            { style: { display: 'flex', alignItems: 'center', gap: 6, marginBottom: 3 } },
+            h('span', { style: { opacity: 0.8 } }, '识别模型'),
+            h('span', { style: { ...S.mono, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } },
+              model ? `${provider}/${model}` : '未识别（先发一条消息）'),
           ),
-          check
-            ? h(
-                'div',
-                { style: { marginTop: 6 } },
-                h(
-                  'div',
-                  { style: dimStyle },
-                  `有更新 ${check.changed} · 一致 ${check.same} · 不可达 ${check.unreachable}`,
-                ),
-                (check.rows || [])
-                  .filter((r) => r.status !== 'same')
-                  .slice(0, 12)
-                  .map((r) =>
-                    h(
-                      'div',
-                      { style: { ...rowStyle, ...monoStyle }, key: r.id },
-                      `${r.id} → ${r.status}${r.error ? ' ' + r.error : ''}`,
-                    ),
-                  ),
-              )
-            : null,
+          h(
+            'div',
+            { style: { display: 'flex', alignItems: 'center', gap: 6 } },
+            h('span', { style: { opacity: 0.8 } }, '当前破甲'),
+            h('span', { style: { color: currentSpell ? '#3fa47a' : 'inherit', fontWeight: 600 } },
+              currentSpell ? shortName(currentSpell) : '未启用'),
+            currentSpell
+              ? h('span', { style: S.dim }, `${kb(currentSpell.bytes)} · 规则 ${pattern || '—'}`)
+              : pattern
+                ? h('span', { style: S.dim }, `规则 ${pattern}`)
+                : null,
+          ),
         ),
 
-        notice ? h('div', { style: { marginTop: 8, color: '#c0392b' } }, notice) : null,
-        !compact && spells.length
-          ? h(
+        // 家族列表
+        h(
+          'div',
+          { style: S.list },
+          grouped.map(([family, list]) => {
+            const expanded = openFamilies.has(family)
+            const isCurrent = family === currentFamily
+            const picked = list.find((s) => s.id === armed[pattern] || s.id === currentId)
+            return h(
               'div',
-              { style: { marginTop: 10, ...dimStyle } },
-              `词库 ${spells.length} 条 · ${state.dataDir}`,
+              { key: family },
+              h(
+                'button',
+                { type: 'button', style: S.famRow, onClick: () => toggleFamily(family) },
+                h('span', { style: { width: 12, ...S.dim } }, expanded ? '▾' : '▸'),
+                h('span', { style: { fontWeight: isCurrent ? 700 : 500 } }, familyName(family)),
+                h('span', { style: S.dim }, `${list.length}`),
+                picked ? h('span', { style: { ...S.dim, marginLeft: 'auto', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, truncate(shortName(picked), 22)) : null,
+              ),
+              expanded
+                ? list.map((spell) =>
+                    h(
+                      'button',
+                      {
+                        type: 'button',
+                        key: spell.id,
+                        style: S.item(spell.id === currentId),
+                        title: spell.label,
+                        onClick: () => choose(spell),
+                      },
+                      h('span', { style: { width: 10, color: '#3fa47a' } }, spell.id === currentId ? '●' : ''),
+                      h('span', { style: { flex: '1 1 auto', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, shortName(spell)),
+                      h('span', { style: S.dim }, kb(spell.bytes)),
+                    ),
+                  )
+                : null,
             )
-          : null,
+          }),
+        ),
+
+        // 底部
+        h(
+          'div',
+          { style: S.foot },
+          h(
+            'button',
+            {
+              type: 'button',
+              style: S.btn,
+              title: '切换作用范围：只改当前这个模型，还是改整条规则（同系列模型一起）',
+              onClick: () => setScope(scope === 'model' ? 'pattern' : 'model'),
+            },
+            scope === 'model' ? `只改 ${truncate(model || '当前模型', 16)}` : `改整组 ${pattern || '—'}`,
+          ),
+          h(
+            'button',
+            { type: 'button', style: S.btn, disabled: !!busy, onClick: disable },
+            '停用',
+          ),
+          h(
+            'button',
+            {
+              type: 'button',
+              style: S.btn,
+              disabled: !!busy,
+              onClick: () => run('position', () => post('/position', { position: state.position === 'top' ? 'bottom' : 'top' })),
+            },
+            state.position === 'top' ? '位置 开头' : '位置 末尾',
+          ),
+          h(
+            'button',
+            {
+              type: 'button',
+              style: S.btn,
+              disabled: !!busy,
+              onClick: async () => {
+                const r = await run('check', () => post('/check', {}))
+                if (r) setUpdate(r)
+              },
+            },
+            busy === 'check' ? '检查中…' : '查更新',
+          ),
+          update
+            ? h(
+                'button',
+                {
+                  type: 'button',
+                  style: { ...S.btn, borderColor: update.changed ? '#3fa47a' : 'rgba(127,127,127,.4)' },
+                  disabled: !!busy || !update.changed,
+                  onClick: () => run('pull', () => post('/pull', {})),
+                },
+                busy === 'pull' ? '拉取中…' : `拉取 ${update.changed} 条`,
+              )
+            : null,
+          notice ? h('span', { style: { color: '#c0392b' } }, notice) : null,
+        ),
       )
     }
 
@@ -373,15 +446,18 @@ window.__ModuleLoader__.load({
 
       useEffect(() => {
         if (!open) return
-        const onDown = (event) => {
-          if (boxRef.current && !boxRef.current.contains(event.target)) setOpen(false)
+        const onDown = (e) => {
+          if (boxRef.current && !boxRef.current.contains(e.target)) setOpen(false)
         }
         document.addEventListener('mousedown', onDown)
         return () => document.removeEventListener('mousedown', onDown)
       }, [open])
 
-      const active = state && state.active
-      const label = state ? (active ? active.label : '破甲关') : '破甲…'
+      const live = state && state.debug && state.debug.lastResolve
+      const currentId = (live && live.spellId) || (state && state.active && state.active.spellId) || ''
+      const spell = state && state.spells ? state.spells.find((s) => s.id === currentId) : null
+      const model = (live && live.model) || (state && state.defaultModel && state.defaultModel.model) || ''
+      const on = !!(state && state.enabled && spell)
 
       return h(
         'div',
@@ -390,51 +466,33 @@ window.__ModuleLoader__.load({
           'button',
           {
             type: 'button',
-            style: chipStyle(!!active && state && state.enabled),
-            title: active
-              ? `${active.pattern} → ${active.spellId}`
-              : '未命中任何破甲词，点击配置',
+            style: S.chip(on),
+            title: spell
+              ? `破甲词 ${spell.label}\n模型 ${model || '未识别'}\n点击更换`
+              : '未命中破甲词，点击配置',
             onClick: () => setOpen((v) => !v),
           },
-          '🛡',
-          h('span', null, label),
+          h('span', null, '🛡'),
+          h('span', { style: { overflow: 'hidden', textOverflow: 'ellipsis' } }, spell ? shortName(spell) : '破甲关'),
+          model ? h('span', { style: { ...S.dim, ...S.mono } }, '· ' + truncate(model, 20)) : null,
         ),
-        open
-          ? h(
-              'div',
-              {
-                style: {
-                  position: 'absolute',
-                  bottom: '100%',
-                  left: 0,
-                  marginBottom: 8,
-                  zIndex: 60,
-                  background: 'var(--dsh-surface, rgba(20,20,22,.98))',
-                  boxShadow: '0 10px 30px rgba(0,0,0,.35)',
-                  borderRadius: 12,
-                },
-              },
-              h(Body, { armor, compact: false }),
-            )
-          : null,
+        open ? h(Panel, { armor }) : null,
       )
     }
 
     // ------------------------------------------------------------ settings
     function SettingsPanel() {
       const armor = useArmor()
-      return h('div', null, h(Body, { armor, compact: false }))
+      return h(Panel, { armor, variant: 'page' })
     }
 
     return {
       inject: ['slots'],
       apply(ctx) {
-        // Register defensively: a slot this build does not expose must not take
-        // the other registration (or the whole module) down with it.
         try {
           ctx.slots.inject('conversation.composer.dock', () =>
             ctx.slots.register(
-              { name: 'conversation.composer.dock', id: 'eni-armor-break', order: 40 },
+              { name: 'conversation.composer.dock', id: 'eni-armor-break', order: DOCK_ORDER },
               Chip,
             ),
           )
