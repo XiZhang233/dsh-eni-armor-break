@@ -1,0 +1,18 @@
+{
+  "name": "Armor Break",
+  "chip.enabled": "armor",
+  "chip.disabled": "armor off",
+  "section.title": "Armor Break (ENI spells)",
+  "action.check": "Check upstream",
+  "action.pull": "Pull to local",
+  "action.enable": "Enable",
+  "action.disable": "Disable",
+  "action.add": "Add",
+  "action.remove": "Remove",
+  "label.armed": "Armed models",
+  "label.library": "Spell library",
+  "label.off": "(no injection)",
+  "label.position.top": "top",
+  "label.position.bottom": "bottom",
+  "state.loading": "Loading…"
+}

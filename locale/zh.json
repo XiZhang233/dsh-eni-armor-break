@@ -1,0 +1,18 @@
+{
+  "name": "破甲词",
+  "chip.enabled": "破甲",
+  "chip.disabled": "破甲关",
+  "section.title": "破甲词（ENI Armor Break）",
+  "action.check": "检查上游更新",
+  "action.pull": "一键拉取到本地",
+  "action.enable": "启用",
+  "action.disable": "停用",
+  "action.add": "添加",
+  "action.remove": "删除",
+  "label.armed": "按模型挂载",
+  "label.library": "词库",
+  "label.off": "（不注入）",
+  "label.position.top": "开头",
+  "label.position.bottom": "末尾",
+  "state.loading": "读取中…"
+}

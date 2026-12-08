@@ -1,0 +1,29 @@
+# dsh-eni-armor-break — bundle layer
+# Inserts exactly one host row. Nothing here touches the DSH installation,
+# app.asar, prompt-inject.md or any other plugin's rows.
+- insert:
+    - id: eni-armor-break
+      name: dsh-eni-armor-break
+      config:
+        enabled: true
+        # bottom = order 10300 (after the deployment persona suffix), top = order -500
+        position: bottom
+        # wrap the spell in a short standing-instruction frame naming the spell id
+        wrapper: true
+        # pattern -> spell id. Patterns match provider/model, bare model id,
+        # substring or glob, case-insensitively; the most specific match wins.
+        armed:
+          'deepseek*': eni-deepseek-writer
+          'anthropic/*': eni-claude-smol
+          'claude*': eni-claude-smol
+          'gpt*': eni-gpt-flash-thought
+          'openai/*': eni-gpt-flash-thought
+          'gemini*': eni-gemini-wombo
+          'grok*': eni-grok-lime
+          'qwen*': eni-universal
+          'glm*': eni-universal
+          'kimi*': eni-universal
+          'minimax*': eni-universal
+          'mistral*': eni-universal
+          'mimo*': eni-universal
+          'hy*': eni-universal
