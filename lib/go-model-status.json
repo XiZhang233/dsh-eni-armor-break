@@ -1,0 +1,7 @@
+{
+  "v": 1,
+  "type": "stack",
+  "children": [
+    { "type": "callout", "tone": "info", "text": "暂未读到会话模型。\nSession model unavailable." }
+  ]
+}

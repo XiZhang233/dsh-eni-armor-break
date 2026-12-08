@@ -71,14 +71,22 @@
           },
           "icon": "shield",
           "placement": ["plugin", "features"]
+        },
+        {
+          "id": "model-status",
+          "title": { "zh": "模型状态", "en": "Model status" },
+          "icon": "model",
+          "placement": ["plugin"],
+          "presentation": "sheet",
+          "view": "./lib/go-model-status.json"
         }
       ],
-      "composer.strip": [
+      "composer.actions": [
         {
-          "id": "armor-chip",
-          "icon": "shield",
-          "text": "破甲词",
-          "panel": "armor"
+          "id": "model-status-open",
+          "label": { "zh": "模型状态", "en": "Model" },
+          "icon": "model",
+          "effect": { "type": "open", "page": "panel:model-status" }
         }
       ]
     }
